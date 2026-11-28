@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="final-stack">
+    <section class="panel">
+        <div class="section-heading">
+            <div><h2>Product Catalog</h2><p>Cari produk berdasarkan nama atau StockCode.</p></div>
+            <span class="subtle-label">{{ display(total) }} products</span>
+        </div>
+        <form action="{{ url_for('page_4') }}" method="get" class="catalog-search">
+            <label for="product-query">Search Products</label>
+            <div class="search-actions">
+                <input id="product-query" name="q" type="search" maxlength="80" value="{{ query }}" placeholder="Product name or StockCode">
+                <button class="button-primary" type="submit">Search</button>
+                <a class="button-secondary" href="{{ url_for('page_4') }}">Reset</a>
+            </div>
+        </form>
+        <p class="small-note" aria-live="polite">{{ display(matched) }} results · {{ products|length }} shown. {% if matched > products|length %}Persempit pencarian untuk menemukan produk lain.{% endif %}</p>
+        {% if products %}
+        <div class="table-wrapper catalog-table"><table><thead><tr><th scope="col">StockCode</th><th scope="col">Product</th><th scope="col">Action</th></tr></thead><tbody>
+        {% for p in products %}
+        <tr data-catalog-row><td>{{ p.stock_code }}</td><td>{{ p.product_name }}</td><td><a class="button-secondary" href="{{ url_for('page_4', q=query, code=p.stock_code) }}#recommendation-results" {% if selected and selected.stock_code == p.stock_code %}aria-current="true"{% endif %}>Select</a></td></tr>
+        {% endfor %}
+        </tbody></table></div>
+        {% else %}<div class="final-empty"><h3>No products found</h3><p>Coba nama atau StockCode lain.</p></div>{% endif %}
+    </section>
+    <section class="panel" id="recommendation-results">
+        <h2>Recommendation Results</h2>
+        <p>Baseline: Support {{ display(model.min_support, 'percent') }} · Confidence {{ display(model.min_confidence, 'percent') }}.</p>
+        {% if selected %}
+        <div class="selected-product"><span class="eyebrow">SELECTED PRODUCT</span><strong>{{ selected.product_name }}</strong><small>StockCode: {{ selected.stock_code }}</small></div>
+        {% if rules %}
+        <p class="small-note">{{ rules|length }} matching rules · Sorted by confidence</p>
+        <div class="final-grid">
+            {% for rule in rules %}
+            <article class="recommendation-card" data-recommendation>
+                <span class="eyebrow">RECOMMENDED PRODUCT</span>
+                {% for name in rule.consequent_names %}<h3>{{ name }}</h3><p>{{ rule.consequent[loop.index0] }}</p>{% endfor %}
+                <dl class="result-metrics">
+                    <div><dt>Confidence</dt><dd>{{ display(rule.confidence, 'percent') }}</dd></div>
+                    <div><dt>Lift</dt><dd>{{ display(rule.lift, 'decimal') }}</dd></div>
+                    <div><dt>Support</dt><dd>{{ display(rule.support, 'percent') }}</dd></div>
+                    <div><dt>Frequency</dt><dd>{{ display(rule.frequency) }}</dd></div>
+                </dl>
+                <p class="small-note">Sebanyak {{ display(rule.confidence, 'percent') }} transaksi yang mengandung antecedent juga mengandung consequent.</p>
+            </article>
+            {% endfor %}
+        </div>
+        {% else %}<div class="final-empty"><h3>No association rule found</h3><p>Produk ini belum memiliki aturan rekomendasi dengan parameter baseline. Tidak berarti produk tersebut tidak pernah dibeli bersama produk lain.</p></div>{% endif %}
+        {% elif code %}<div class="final-empty"><h3>Product not found</h3><p>StockCode tidak terdaftar pada katalog penelitian.</p></div>
+        {% else %}<div class="final-empty"><h3>Select a product</h3><p>Pilih produk dari katalog atau gunakan contoh produk di bawah.</p></div>{% endif %}
+        <p class="insight">Rekomendasi merupakan asosiasi pembelian historis, bukan prediksi pasti atau hubungan sebab-akibat.</p>
+    </section>
+    <section class="panel"><h2>Try a Product</h2><p>Produk yang memiliki aturan dengan satu antecedent pada baseline.</p>
+        <div class="quick-products">{% for p in quick_products %}<a class="button-secondary" href="{{ url_for('page_4', q=p.stock_code, code=p.stock_code) }}#recommendation-results">{{ p.product_name }} <small>{{ p.stock_code }}</small></a>{% endfor %}</div>
+    </section>
+</div>
+{% endblock %}

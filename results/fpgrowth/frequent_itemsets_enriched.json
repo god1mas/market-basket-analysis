@@ -1,0 +1,1595 @@
+[
+    {
+        "items": [
+            "85123A"
+        ],
+        "freq": 2265,
+        "itemset_size": 1,
+        "support": 0.11455014413594296,
+        "product_names": [
+            "WHITE HANGING HEART T-LIGHT HOLDER"
+        ]
+    },
+    {
+        "items": [
+            "85099B"
+        ],
+        "freq": 2089,
+        "itemset_size": 1,
+        "support": 0.10564911748343701,
+        "product_names": [
+            "JUMBO BAG RED RETROSPOT"
+        ]
+    },
+    {
+        "items": [
+            "22423"
+        ],
+        "freq": 1988,
+        "itemset_size": 1,
+        "support": 0.10054114196126031,
+        "product_names": [
+            "REGENCY CAKESTAND 3 TIER"
+        ]
+    },
+    {
+        "items": [
+            "47566"
+        ],
+        "freq": 1685,
+        "itemset_size": 1,
+        "support": 0.08521721539473019,
+        "product_names": [
+            "PARTY BUNTING"
+        ]
+    },
+    {
+        "items": [
+            "20725"
+        ],
+        "freq": 1565,
+        "itemset_size": 1,
+        "support": 0.0791483335862034,
+        "product_names": [
+            "LUNCH BAG RED RETROSPOT"
+        ]
+    },
+    {
+        "items": [
+            "84879"
+        ],
+        "freq": 1455,
+        "itemset_size": 1,
+        "support": 0.0735851919283872,
+        "product_names": [
+            "ASSORTED COLOUR BIRD ORNAMENT"
+        ]
+    },
+    {
+        "items": [
+            "22197"
+        ],
+        "freq": 1392,
+        "itemset_size": 1,
+        "support": 0.07039902897891064,
+        "product_names": [
+            "POPCORN HOLDER"
+        ]
+    },
+    {
+        "items": [
+            "22720"
+        ],
+        "freq": 1385,
+        "itemset_size": 1,
+        "support": 0.07004501087341324,
+        "product_names": [
+            "SET OF 3 CAKE TINS PANTRY DESIGN"
+        ]
+    },
+    {
+        "items": [
+            "21212"
+        ],
+        "freq": 1320,
+        "itemset_size": 1,
+        "support": 0.06675769989379457,
+        "product_names": [
+            "PACK OF 72 RETROSPOT CAKE CASES"
+        ]
+    },
+    {
+        "items": [
+            "22383"
+        ],
+        "freq": 1284,
+        "itemset_size": 1,
+        "support": 0.06493703535123653,
+        "product_names": [
+            "LUNCH BAG SUKI DESIGN"
+        ]
+    },
+    {
+        "items": [
+            "20727"
+        ],
+        "freq": 1273,
+        "itemset_size": 1,
+        "support": 0.06438072118545492,
+        "product_names": [
+            "LUNCH BAG  BLACK SKULL."
+        ]
+    },
+    {
+        "items": [
+            "22457"
+        ],
+        "freq": 1249,
+        "itemset_size": 1,
+        "support": 0.06316694482374956,
+        "product_names": [
+            "NATURAL SLATE HEART CHALKBOARD"
+        ]
+    },
+    {
+        "items": [
+            "23203"
+        ],
+        "freq": 1231,
+        "itemset_size": 1,
+        "support": 0.06225661255247054,
+        "product_names": [
+            "JUMBO BAG VINTAGE DOILY"
+        ]
+    },
+    {
+        "items": [
+            "22386"
+        ],
+        "freq": 1218,
+        "itemset_size": 1,
+        "support": 0.061599150356546804,
+        "product_names": [
+            "JUMBO BAG PINK POLKADOT"
+        ]
+    },
+    {
+        "items": [
+            "22469"
+        ],
+        "freq": 1201,
+        "itemset_size": 1,
+        "support": 0.060739392100338845,
+        "product_names": [
+            "HEART OF WICKER SMALL"
+        ]
+    },
+    {
+        "items": [
+            "21931"
+        ],
+        "freq": 1184,
+        "itemset_size": 1,
+        "support": 0.059879633844130885,
+        "product_names": [
+            "JUMBO STORAGE BAG SUKI"
+        ]
+    },
+    {
+        "items": [
+            "22411"
+        ],
+        "freq": 1175,
+        "itemset_size": 1,
+        "support": 0.05942446770849138,
+        "product_names": [
+            "JUMBO SHOPPER VINTAGE RED PAISLEY"
+        ]
+    },
+    {
+        "items": [
+            "22961"
+        ],
+        "freq": 1162,
+        "itemset_size": 1,
+        "support": 0.058767005512567645,
+        "product_names": [
+            "JAM MAKING SET PRINTED"
+        ]
+    },
+    {
+        "items": [
+            "22086"
+        ],
+        "freq": 1160,
+        "itemset_size": 1,
+        "support": 0.05866585748242553,
+        "product_names": [
+            "PAPER CHAIN KIT 50'S CHRISTMAS"
+        ]
+    },
+    {
+        "items": [
+            "22382"
+        ],
+        "freq": 1157,
+        "itemset_size": 1,
+        "support": 0.05851413543721236,
+        "product_names": [
+            "LUNCH BAG SPACEBOY DESIGN"
+        ]
+    },
+    {
+        "items": [
+            "20728"
+        ],
+        "freq": 1150,
+        "itemset_size": 1,
+        "support": 0.058160117331714965,
+        "product_names": [
+            "LUNCH BAG CARS BLUE"
+        ]
+    },
+    {
+        "items": [
+            "23298"
+        ],
+        "freq": 1146,
+        "itemset_size": 1,
+        "support": 0.05795782127143074,
+        "product_names": [
+            "SPOTTY BUNTING"
+        ]
+    },
+    {
+        "items": [
+            "22960"
+        ],
+        "freq": 1132,
+        "itemset_size": 1,
+        "support": 0.057249785060435945,
+        "product_names": [
+            "JAM MAKING SET WITH JARS"
+        ]
+    },
+    {
+        "items": [
+            "22666"
+        ],
+        "freq": 1111,
+        "itemset_size": 1,
+        "support": 0.05618773074394376,
+        "product_names": [
+            "RECIPE BOX PANTRY YELLOW DESIGN"
+        ]
+    },
+    {
+        "items": [
+            "82482"
+        ],
+        "freq": 1100,
+        "itemset_size": 1,
+        "support": 0.05563141657816214,
+        "product_names": [
+            "WOODEN PICTURE FRAME WHITE FINISH"
+        ]
+    },
+    {
+        "items": [
+            "23209"
+        ],
+        "freq": 1098,
+        "itemset_size": 1,
+        "support": 0.055530268548020026,
+        "product_names": [
+            "LUNCH BAG VINTAGE DOILY"
+        ]
+    },
+    {
+        "items": [
+            "22384"
+        ],
+        "freq": 1090,
+        "itemset_size": 1,
+        "support": 0.05512567642745157,
+        "product_names": [
+            "LUNCH BAG PINK POLKADOT"
+        ]
+    },
+    {
+        "items": [
+            "22993"
+        ],
+        "freq": 1073,
+        "itemset_size": 1,
+        "support": 0.05426591817124361,
+        "product_names": [
+            "SET OF 4 PANTRY JELLY MOULDS"
+        ]
+    },
+    {
+        "items": [
+            "22699"
+        ],
+        "freq": 1065,
+        "itemset_size": 1,
+        "support": 0.053861326050675166,
+        "product_names": [
+            "ROSES REGENCY TEACUP AND SAUCER"
+        ]
+    },
+    {
+        "items": [
+            "22727"
+        ],
+        "freq": 1051,
+        "itemset_size": 1,
+        "support": 0.05315328983968037,
+        "product_names": [
+            "ALARM CLOCK BAKELIKE RED"
+        ]
+    },
+    {
+        "items": [
+            "22178"
+        ],
+        "freq": 1037,
+        "itemset_size": 1,
+        "support": 0.05244525362868558,
+        "product_names": [
+            "VICTORIAN GLASS HANGING T-LIGHT"
+        ]
+    },
+    {
+        "items": [
+            "23206"
+        ],
+        "freq": 1036,
+        "itemset_size": 1,
+        "support": 0.05239467961361453,
+        "product_names": [
+            "LUNCH BAG APPLE DESIGN"
+        ]
+    },
+    {
+        "items": [
+            "20724"
+        ],
+        "freq": 1032,
+        "itemset_size": 1,
+        "support": 0.0521923835533303,
+        "product_names": [
+            "RED RETROSPOT CHARLOTTE BAG"
+        ]
+    },
+    {
+        "items": [
+            "20726"
+        ],
+        "freq": 1017,
+        "itemset_size": 1,
+        "support": 0.051433773327264454,
+        "product_names": [
+            "LUNCH BAG WOODLAND"
+        ]
+    },
+    {
+        "items": [
+            "22697"
+        ],
+        "freq": 1013,
+        "itemset_size": 1,
+        "support": 0.05123147726698023,
+        "product_names": [
+            "GREEN REGENCY TEACUP AND SAUCER"
+        ]
+    },
+    {
+        "items": [
+            "23084"
+        ],
+        "freq": 994,
+        "itemset_size": 1,
+        "support": 0.050270570980630154,
+        "product_names": [
+            "RABBIT NIGHT LIGHT"
+        ]
+    },
+    {
+        "items": [
+            "21080"
+        ],
+        "freq": 986,
+        "itemset_size": 1,
+        "support": 0.0498659788600617,
+        "product_names": [
+            "SET/20 RED RETROSPOT PAPER NAPKINS"
+        ]
+    },
+    {
+        "items": [
+            "22726"
+        ],
+        "freq": 980,
+        "itemset_size": 1,
+        "support": 0.04956253476963536,
+        "product_names": [
+            "ALARM CLOCK BAKELIKE GREEN"
+        ]
+    },
+    {
+        "items": [
+            "23199"
+        ],
+        "freq": 978,
+        "itemset_size": 1,
+        "support": 0.04946138673949325,
+        "product_names": [
+            "JUMBO BAG APPLES"
+        ]
+    },
+    {
+        "items": [
+            "82494L"
+        ],
+        "freq": 971,
+        "itemset_size": 1,
+        "support": 0.049107368633995854,
+        "product_names": [
+            "WOODEN FRAME ANTIQUE WHITE"
+        ]
+    },
+    {
+        "items": [
+            "22139"
+        ],
+        "freq": 962,
+        "itemset_size": 1,
+        "support": 0.04865220249835635,
+        "product_names": [
+            "RETROSPOT TEA SET CERAMIC 11 PC"
+        ]
+    },
+    {
+        "items": [
+            "22077"
+        ],
+        "freq": 955,
+        "itemset_size": 1,
+        "support": 0.04829818439285895,
+        "product_names": [
+            "6 RIBBONS RUSTIC CHARM"
+        ]
+    },
+    {
+        "items": [
+            "22138"
+        ],
+        "freq": 934,
+        "itemset_size": 1,
+        "support": 0.04723613007636676,
+        "product_names": [
+            "BAKING SET 9 PIECE RETROSPOT"
+        ]
+    },
+    {
+        "items": [
+            "85099C"
+        ],
+        "freq": 933,
+        "itemset_size": 1,
+        "support": 0.04718555606129571,
+        "product_names": [
+            "JUMBO  BAG BAROQUE BLACK WHITE"
+        ]
+    },
+    {
+        "items": [
+            "21790"
+        ],
+        "freq": 926,
+        "itemset_size": 1,
+        "support": 0.04683153795579831,
+        "product_names": [
+            "VINTAGE SNAP CARDS"
+        ]
+    },
+    {
+        "items": [
+            "22470"
+        ],
+        "freq": 925,
+        "itemset_size": 1,
+        "support": 0.046780963940727255,
+        "product_names": [
+            "HEART OF WICKER LARGE"
+        ]
+    },
+    {
+        "items": [
+            "23301"
+        ],
+        "freq": 913,
+        "itemset_size": 1,
+        "support": 0.046174075759874575,
+        "product_names": [
+            "GARDENERS KNEELING PAD KEEP CALM"
+        ]
+    },
+    {
+        "items": [
+            "23201"
+        ],
+        "freq": 906,
+        "itemset_size": 1,
+        "support": 0.04582005765437718,
+        "product_names": [
+            "JUMBO BAG ALPHABET"
+        ]
+    },
+    {
+        "items": [
+            "84946"
+        ],
+        "freq": 905,
+        "itemset_size": 1,
+        "support": 0.04576948363930612,
+        "product_names": [
+            "ANTIQUE SILVER T-LIGHT GLASS"
+        ]
+    },
+    {
+        "items": [
+            "22629"
+        ],
+        "freq": 900,
+        "itemset_size": 1,
+        "support": 0.04551661356395084,
+        "product_names": [
+            "SPACEBOY LUNCH BOX"
+        ]
+    },
+    {
+        "items": [
+            "22355"
+        ],
+        "freq": 882,
+        "itemset_size": 1,
+        "support": 0.04460628129267182,
+        "product_names": [
+            "CHARLOTTE BAG SUKI DESIGN"
+        ]
+    },
+    {
+        "items": [
+            "20914"
+        ],
+        "freq": 880,
+        "itemset_size": 1,
+        "support": 0.044505133262529716,
+        "product_names": [
+            "SET/5 RED RETROSPOT LID GLASS BOWLS"
+        ]
+    },
+    {
+        "items": [
+            "23202"
+        ],
+        "freq": 879,
+        "itemset_size": 1,
+        "support": 0.044454559247458655,
+        "product_names": [
+            "JUMBO BAG VINTAGE LEAF"
+        ]
+    },
+    {
+        "items": [
+            "23245"
+        ],
+        "freq": 873,
+        "itemset_size": 1,
+        "support": 0.044151115157032315,
+        "product_names": [
+            "SET OF 3 REGENCY CAKE TINS"
+        ]
+    },
+    {
+        "items": [
+            "21034"
+        ],
+        "freq": 871,
+        "itemset_size": 1,
+        "support": 0.0440499671268902,
+        "product_names": [
+            "REX CASH+CARRY JUMBO SHOPPER"
+        ]
+    },
+    {
+        "items": [
+            "21977"
+        ],
+        "freq": 869,
+        "itemset_size": 1,
+        "support": 0.04394881909674809,
+        "product_names": [
+            "PACK OF 60 PINK PAISLEY CAKE CASES"
+        ]
+    },
+    {
+        "items": [
+            "21929"
+        ],
+        "freq": 865,
+        "itemset_size": 1,
+        "support": 0.04374652303646386,
+        "product_names": [
+            "JUMBO BAG PINK VINTAGE PAISLEY"
+        ]
+    },
+    {
+        "items": [
+            "20712"
+        ],
+        "freq": 863,
+        "itemset_size": 1,
+        "support": 0.04364537500632175,
+        "product_names": [
+            "JUMBO BAG WOODLAND ANIMALS"
+        ]
+    },
+    {
+        "items": [
+            "22112"
+        ],
+        "freq": 858,
+        "itemset_size": 1,
+        "support": 0.04339250493096647,
+        "product_names": [
+            "CHOCOLATE HOT WATER BOTTLE"
+        ]
+    },
+    {
+        "items": [
+            "22630"
+        ],
+        "freq": 850,
+        "itemset_size": 1,
+        "support": 0.042987912810398016,
+        "product_names": [
+            "DOLLY GIRL LUNCH BOX"
+        ]
+    },
+    {
+        "items": [
+            "21731"
+        ],
+        "freq": 849,
+        "itemset_size": 1,
+        "support": 0.04293733879532696,
+        "product_names": [
+            "RED TOADSTOOL LED NIGHT LIGHT"
+        ]
+    },
+    {
+        "items": [
+            "21181"
+        ],
+        "freq": 845,
+        "itemset_size": 1,
+        "support": 0.042735042735042736,
+        "product_names": [
+            "PLEASE ONE PERSON METAL SIGN"
+        ]
+    },
+    {
+        "items": [
+            "22722"
+        ],
+        "freq": 834,
+        "itemset_size": 1,
+        "support": 0.042178728569261116,
+        "product_names": [
+            "SET OF 6 SPICE TINS PANTRY DESIGN"
+        ]
+    },
+    {
+        "items": [
+            "20719"
+        ],
+        "freq": 833,
+        "itemset_size": 1,
+        "support": 0.042128154554190056,
+        "product_names": [
+            "WOODLAND CHARLOTTE BAG"
+        ]
+    },
+    {
+        "items": [
+            "21232"
+        ],
+        "freq": 831,
+        "itemset_size": 1,
+        "support": 0.04202700652404794,
+        "product_names": [
+            "STRAWBERRY CERAMIC TRINKET BOX"
+        ]
+    },
+    {
+        "items": [
+            "84991"
+        ],
+        "freq": 828,
+        "itemset_size": 1,
+        "support": 0.041875284478834776,
+        "product_names": [
+            "60 TEATIME FAIRY CAKE CASES"
+        ]
+    },
+    {
+        "items": [
+            "22386",
+            "85099B"
+        ],
+        "freq": 825,
+        "itemset_size": 2,
+        "support": 0.0417235624336216,
+        "product_names": [
+            "JUMBO BAG PINK POLKADOT",
+            "JUMBO BAG RED RETROSPOT"
+        ]
+    },
+    {
+        "items": [
+            "85099F"
+        ],
+        "freq": 822,
+        "itemset_size": 1,
+        "support": 0.041571840388408436,
+        "product_names": [
+            "JUMBO BAG STRAWBERRY"
+        ]
+    },
+    {
+        "items": [
+            "22910"
+        ],
+        "freq": 820,
+        "itemset_size": 1,
+        "support": 0.04147069235826632,
+        "product_names": [
+            "PAPER CHAIN KIT VINTAGE CHRISTMAS"
+        ]
+    },
+    {
+        "items": [
+            "21175"
+        ],
+        "freq": 809,
+        "itemset_size": 1,
+        "support": 0.0409143781924847,
+        "product_names": [
+            "GIN + TONIC DIET METAL SIGN"
+        ]
+    },
+    {
+        "items": [
+            "21928"
+        ],
+        "freq": 806,
+        "itemset_size": 1,
+        "support": 0.04076265614727153,
+        "product_names": [
+            "JUMBO BAG SCANDINAVIAN BLUE PAISLEY"
+        ]
+    },
+    {
+        "items": [
+            "22090"
+        ],
+        "freq": 798,
+        "itemset_size": 1,
+        "support": 0.04035806402670308,
+        "product_names": [
+            "PAPER BUNTING RETROSPOT"
+        ]
+    },
+    {
+        "items": [
+            "22728"
+        ],
+        "freq": 783,
+        "itemset_size": 1,
+        "support": 0.03959945380063723,
+        "product_names": [
+            "ALARM CLOCK BAKELIKE PINK"
+        ]
+    },
+    {
+        "items": [
+            "23355"
+        ],
+        "freq": 782,
+        "itemset_size": 1,
+        "support": 0.03954887978556618,
+        "product_names": [
+            "HOT WATER BOTTLE KEEP CALM"
+        ]
+    },
+    {
+        "items": [
+            "21754"
+        ],
+        "freq": 777,
+        "itemset_size": 1,
+        "support": 0.0392960097102109,
+        "product_names": [
+            "HOME BUILDING BLOCK WORD"
+        ]
+    },
+    {
+        "items": [
+            "22558"
+        ],
+        "freq": 772,
+        "itemset_size": 1,
+        "support": 0.03904313963485561,
+        "product_names": [
+            "CLOTHES PEGS RETROSPOT PACK 24"
+        ]
+    },
+    {
+        "items": [
+            "22111"
+        ],
+        "freq": 771,
+        "itemset_size": 1,
+        "support": 0.03899256561978456,
+        "product_names": [
+            "SCOTTIE DOG HOT WATER BOTTLE"
+        ]
+    },
+    {
+        "items": [
+            "22697",
+            "22699"
+        ],
+        "freq": 767,
+        "itemset_size": 2,
+        "support": 0.03879026955950033,
+        "product_names": [
+            "GREEN REGENCY TEACUP AND SAUCER",
+            "ROSES REGENCY TEACUP AND SAUCER"
+        ]
+    },
+    {
+        "items": [
+            "22698"
+        ],
+        "freq": 765,
+        "itemset_size": 1,
+        "support": 0.03868912152935822,
+        "product_names": [
+            "PINK REGENCY TEACUP AND SAUCER"
+        ]
+    },
+    {
+        "items": [
+            "23300"
+        ],
+        "freq": 758,
+        "itemset_size": 1,
+        "support": 0.038335103423860824,
+        "product_names": [
+            "GARDENERS KNEELING PAD CUP OF TEA"
+        ]
+    },
+    {
+        "items": [
+            "22379"
+        ],
+        "freq": 748,
+        "itemset_size": 1,
+        "support": 0.03782936327315026,
+        "product_names": [
+            "RECYCLING BAG RETROSPOT"
+        ]
+    },
+    {
+        "items": [
+            "22356"
+        ],
+        "freq": 742,
+        "itemset_size": 1,
+        "support": 0.03752591918272392,
+        "product_names": [
+            "CHARLOTTE BAG PINK POLKADOT"
+        ]
+    },
+    {
+        "items": [
+            "21733"
+        ],
+        "freq": 741,
+        "itemset_size": 1,
+        "support": 0.03747534516765286,
+        "product_names": [
+            "RED HANGING HEART T-LIGHT HOLDER"
+        ]
+    },
+    {
+        "items": [
+            "23207"
+        ],
+        "freq": 740,
+        "itemset_size": 1,
+        "support": 0.037424771152581804,
+        "product_names": [
+            "LUNCH BAG ALPHABET DESIGN"
+        ]
+    },
+    {
+        "items": [
+            "22326"
+        ],
+        "freq": 732,
+        "itemset_size": 1,
+        "support": 0.03702017903201335,
+        "product_names": [
+            "ROUND SNACK BOXES SET OF4 WOODLAND"
+        ]
+    },
+    {
+        "items": [
+            "23284"
+        ],
+        "freq": 728,
+        "itemset_size": 1,
+        "support": 0.036817882971729124,
+        "product_names": [
+            "DOORMAT KEEP CALM AND COME IN"
+        ]
+    },
+    {
+        "items": [
+            "84978"
+        ],
+        "freq": 728,
+        "itemset_size": 1,
+        "support": 0.036817882971729124,
+        "product_names": [
+            "HANGING HEART JAR T-LIGHT HOLDER"
+        ]
+    },
+    {
+        "items": [
+            "21931",
+            "85099B"
+        ],
+        "freq": 724,
+        "itemset_size": 2,
+        "support": 0.0366155869114449,
+        "product_names": [
+            "JUMBO STORAGE BAG SUKI",
+            "JUMBO BAG RED RETROSPOT"
+        ]
+    },
+    {
+        "items": [
+            "21166"
+        ],
+        "freq": 723,
+        "itemset_size": 1,
+        "support": 0.036565012896373844,
+        "product_names": [
+            "COOK WITH WINE METAL SIGN"
+        ]
+    },
+    {
+        "items": [
+            "20723"
+        ],
+        "freq": 722,
+        "itemset_size": 1,
+        "support": 0.036514438881302784,
+        "product_names": [
+            "STRAWBERRY CHARLOTTE BAG"
+        ]
+    },
+    {
+        "items": [
+            "23344"
+        ],
+        "freq": 716,
+        "itemset_size": 1,
+        "support": 0.03621099479087645,
+        "product_names": [
+            "JUMBO BAG 50'S CHRISTMAS"
+        ]
+    },
+    {
+        "items": [
+            "22624"
+        ],
+        "freq": 711,
+        "itemset_size": 1,
+        "support": 0.035958124715521164,
+        "product_names": [
+            "IVORY KITCHEN SCALES"
+        ]
+    },
+    {
+        "items": [
+            "22659"
+        ],
+        "freq": 707,
+        "itemset_size": 1,
+        "support": 0.03575582865523694,
+        "product_names": [
+            "LUNCH BOX I LOVE LONDON"
+        ]
+    },
+    {
+        "items": [
+            "21930"
+        ],
+        "freq": 705,
+        "itemset_size": 1,
+        "support": 0.035654680625094824,
+        "product_names": [
+            "JUMBO STORAGE BAG SKULLS"
+        ]
+    },
+    {
+        "items": [
+            "22554"
+        ],
+        "freq": 704,
+        "itemset_size": 1,
+        "support": 0.03560410661002377,
+        "product_names": [
+            "PLASTERS IN TIN WOODLAND ANIMALS"
+        ]
+    },
+    {
+        "items": [
+            "20685"
+        ],
+        "freq": 696,
+        "itemset_size": 1,
+        "support": 0.03519951448945532,
+        "product_names": [
+            "DOORMAT RED RETROSPOT"
+        ]
+    },
+    {
+        "items": [
+            "84380"
+        ],
+        "freq": 688,
+        "itemset_size": 1,
+        "support": 0.034794922368886864,
+        "product_names": [
+            "SET OF 3 BUTTERFLY COOKIE CUTTERS"
+        ]
+    },
+    {
+        "items": [
+            "22385"
+        ],
+        "freq": 686,
+        "itemset_size": 1,
+        "support": 0.03469377433874475,
+        "product_names": [
+            "JUMBO BAG SPACEBOY DESIGN"
+        ]
+    },
+    {
+        "items": [
+            "82484"
+        ],
+        "freq": 685,
+        "itemset_size": 1,
+        "support": 0.0346432003236737,
+        "product_names": [
+            "WOOD BLACK BOARD ANT WHITE FINISH"
+        ]
+    },
+    {
+        "items": [
+            "84378"
+        ],
+        "freq": 685,
+        "itemset_size": 1,
+        "support": 0.0346432003236737,
+        "product_names": [
+            "SET OF 3 HEART COOKIE CUTTERS"
+        ]
+    },
+    {
+        "items": [
+            "22662"
+        ],
+        "freq": 682,
+        "itemset_size": 1,
+        "support": 0.034491478278460524,
+        "product_names": [
+            "LUNCH BAG DOLLY GIRL DESIGN"
+        ]
+    },
+    {
+        "items": [
+            "22467"
+        ],
+        "freq": 681,
+        "itemset_size": 1,
+        "support": 0.03444090426338947,
+        "product_names": [
+            "GUMBALL COAT RACK"
+        ]
+    },
+    {
+        "items": [
+            "22411",
+            "85099B"
+        ],
+        "freq": 680,
+        "itemset_size": 2,
+        "support": 0.03439033024831841,
+        "product_names": [
+            "JUMBO SHOPPER VINTAGE RED PAISLEY",
+            "JUMBO BAG RED RETROSPOT"
+        ]
+    },
+    {
+        "items": [
+            "85152"
+        ],
+        "freq": 677,
+        "itemset_size": 1,
+        "support": 0.034238608203105245,
+        "product_names": [
+            "HAND OVER THE CHOCOLATE   SIGN"
+        ]
+    },
+    {
+        "items": [
+            "22551"
+        ],
+        "freq": 673,
+        "itemset_size": 1,
+        "support": 0.03403631214282102,
+        "product_names": [
+            "PLASTERS IN TIN SPACEBOY"
+        ]
+    },
+    {
+        "items": [
+            "22907"
+        ],
+        "freq": 670,
+        "itemset_size": 1,
+        "support": 0.03388459009760785,
+        "product_names": [
+            "PACK OF 20 NAPKINS PANTRY DESIGN"
+        ]
+    },
+    {
+        "items": [
+            "22966"
+        ],
+        "freq": 670,
+        "itemset_size": 1,
+        "support": 0.03388459009760785,
+        "product_names": [
+            "GINGERBREAD MAN COOKIE CUTTER"
+        ]
+    },
+    {
+        "items": [
+            "23208"
+        ],
+        "freq": 668,
+        "itemset_size": 1,
+        "support": 0.03378344206746574,
+        "product_names": [
+            "LUNCH BAG VINTAGE LEAF DESIGN"
+        ]
+    },
+    {
+        "items": [
+            "21213"
+        ],
+        "freq": 663,
+        "itemset_size": 1,
+        "support": 0.03353057199211045,
+        "product_names": [
+            "PACK OF 72 SKULL CAKE CASES"
+        ]
+    },
+    {
+        "items": [
+            "21915"
+        ],
+        "freq": 661,
+        "itemset_size": 1,
+        "support": 0.03342942396196834,
+        "product_names": [
+            "RED  HARMONICA IN BOX"
+        ]
+    },
+    {
+        "items": [
+            "79321"
+        ],
+        "freq": 661,
+        "itemset_size": 1,
+        "support": 0.03342942396196834,
+        "product_names": [
+            "CHILLI LIGHTS"
+        ]
+    },
+    {
+        "items": [
+            "20713"
+        ],
+        "freq": 657,
+        "itemset_size": 1,
+        "support": 0.03322712790168411,
+        "product_names": [
+            "JUMBO BAG OWLS"
+        ]
+    },
+    {
+        "items": [
+            "22835"
+        ],
+        "freq": 657,
+        "itemset_size": 1,
+        "support": 0.03322712790168411,
+        "product_names": [
+            "HOT WATER BOTTLE I AM SO POORLY"
+        ]
+    },
+    {
+        "items": [
+            "20725",
+            "22383"
+        ],
+        "freq": 655,
+        "itemset_size": 2,
+        "support": 0.033125979871542005,
+        "product_names": [
+            "LUNCH BAG RED RETROSPOT",
+            "LUNCH BAG SUKI DESIGN"
+        ]
+    },
+    {
+        "items": [
+            "22865"
+        ],
+        "freq": 654,
+        "itemset_size": 1,
+        "support": 0.033075405856470945,
+        "product_names": [
+            "HAND WARMER OWL DESIGN"
+        ]
+    },
+    {
+        "items": [
+            "22969"
+        ],
+        "freq": 646,
+        "itemset_size": 1,
+        "support": 0.03267081373590249,
+        "product_names": [
+            "HOMEMADE JAM SCENTED CANDLES"
+        ]
+    },
+    {
+        "items": [
+            "22114"
+        ],
+        "freq": 643,
+        "itemset_size": 1,
+        "support": 0.032519091690689325,
+        "product_names": [
+            "HOT WATER BOTTLE TEA AND SYMPATHY"
+        ]
+    },
+    {
+        "items": [
+            "20725",
+            "20727"
+        ],
+        "freq": 641,
+        "itemset_size": 2,
+        "support": 0.03241794366054721,
+        "product_names": [
+            "LUNCH BAG RED RETROSPOT",
+            "LUNCH BAG  BLACK SKULL."
+        ]
+    },
+    {
+        "items": [
+            "22726",
+            "22727"
+        ],
+        "freq": 640,
+        "itemset_size": 2,
+        "support": 0.03236736964547615,
+        "product_names": [
+            "ALARM CLOCK BAKELIKE GREEN",
+            "ALARM CLOCK BAKELIKE RED"
+        ]
+    },
+    {
+        "items": [
+            "22697",
+            "22698"
+        ],
+        "freq": 632,
+        "itemset_size": 2,
+        "support": 0.031962777524907705,
+        "product_names": [
+            "GREEN REGENCY TEACUP AND SAUCER",
+            "PINK REGENCY TEACUP AND SAUCER"
+        ]
+    },
+    {
+        "items": [
+            "82580"
+        ],
+        "freq": 631,
+        "itemset_size": 1,
+        "support": 0.031912203509836645,
+        "product_names": [
+            "BATHROOM METAL SIGN"
+        ]
+    },
+    {
+        "items": [
+            "21755"
+        ],
+        "freq": 629,
+        "itemset_size": 1,
+        "support": 0.03181105547969453,
+        "product_names": [
+            "LOVE BUILDING BLOCK WORD"
+        ]
+    },
+    {
+        "items": [
+            "23307"
+        ],
+        "freq": 629,
+        "itemset_size": 1,
+        "support": 0.03181105547969453,
+        "product_names": [
+            "SET OF 60 PANTRY DESIGN CAKE CASES"
+        ]
+    },
+    {
+        "items": [
+            "23321"
+        ],
+        "freq": 629,
+        "itemset_size": 1,
+        "support": 0.03181105547969453,
+        "product_names": [
+            "SMALL WHITE HEART OF WICKER"
+        ]
+    },
+    {
+        "items": [
+            "21485"
+        ],
+        "freq": 623,
+        "itemset_size": 1,
+        "support": 0.03150761138926819,
+        "product_names": [
+            "RETROSPOT HEART HOT WATER BOTTLE"
+        ]
+    },
+    {
+        "items": [
+            "84755"
+        ],
+        "freq": 621,
+        "itemset_size": 1,
+        "support": 0.03140646335912608,
+        "product_names": [
+            "COLOUR GLASS T-LIGHT HOLDER HANGING"
+        ]
+    },
+    {
+        "items": [
+            "22952"
+        ],
+        "freq": 619,
+        "itemset_size": 1,
+        "support": 0.031305315328983965,
+        "product_names": [
+            "60 CAKE CASES VINTAGE CHRISTMAS"
+        ]
+    },
+    {
+        "items": [
+            "20972"
+        ],
+        "freq": 616,
+        "itemset_size": 1,
+        "support": 0.0311535932837708,
+        "product_names": [
+            "PINK CREAM FELT CRAFT TRINKET BOX"
+        ]
+    },
+    {
+        "items": [
+            "48138"
+        ],
+        "freq": 616,
+        "itemset_size": 1,
+        "support": 0.0311535932837708,
+        "product_names": [
+            "DOORMAT UNION FLAG"
+        ]
+    },
+    {
+        "items": [
+            "84992"
+        ],
+        "freq": 615,
+        "itemset_size": 1,
+        "support": 0.031103019268699742,
+        "product_names": [
+            "72 SWEETHEART FAIRY CAKE CASES"
+        ]
+    },
+    {
+        "items": [
+            "22083"
+        ],
+        "freq": 610,
+        "itemset_size": 1,
+        "support": 0.03085014919334446,
+        "product_names": [
+            "PAPER CHAIN KIT RETROSPOT"
+        ]
+    },
+    {
+        "items": [
+            "22909"
+        ],
+        "freq": 610,
+        "itemset_size": 1,
+        "support": 0.03085014919334446,
+        "product_names": [
+            "SET OF 20 VINTAGE CHRISTMAS NAPKINS"
+        ]
+    },
+    {
+        "items": [
+            "22621"
+        ],
+        "freq": 609,
+        "itemset_size": 1,
+        "support": 0.030799575178273402,
+        "product_names": [
+            "TRADITIONAL KNITTING NANCY"
+        ]
+    },
+    {
+        "items": [
+            "82583"
+        ],
+        "freq": 609,
+        "itemset_size": 1,
+        "support": 0.030799575178273402,
+        "product_names": [
+            "HOT BATHS METAL SIGN"
+        ]
+    },
+    {
+        "items": [
+            "21791"
+        ],
+        "freq": 607,
+        "itemset_size": 1,
+        "support": 0.03069842714813129,
+        "product_names": [
+            "VINTAGE HEADS AND TAILS CARD GAME"
+        ]
+    },
+    {
+        "items": [
+            "20725",
+            "22384"
+        ],
+        "freq": 606,
+        "itemset_size": 2,
+        "support": 0.030647853133060232,
+        "product_names": [
+            "LUNCH BAG RED RETROSPOT",
+            "LUNCH BAG PINK POLKADOT"
+        ]
+    },
+    {
+        "items": [
+            "82486"
+        ],
+        "freq": 605,
+        "itemset_size": 1,
+        "support": 0.030597279117989176,
+        "product_names": [
+            "WOOD S/3 CABINET ANT WHITE FINISH"
+        ]
+    },
+    {
+        "items": [
+            "21914"
+        ],
+        "freq": 603,
+        "itemset_size": 1,
+        "support": 0.030496131087847066,
+        "product_names": [
+            "BLUE HARMONICA IN BOX"
+        ]
+    },
+    {
+        "items": [
+            "84970S"
+        ],
+        "freq": 603,
+        "itemset_size": 1,
+        "support": 0.030496131087847066,
+        "product_names": [
+            "HANGING HEART ZINC T-LIGHT HOLDER"
+        ]
+    },
+    {
+        "items": [
+            "21975"
+        ],
+        "freq": 601,
+        "itemset_size": 1,
+        "support": 0.030394983057704952,
+        "product_names": [
+            "PACK OF 60 DINOSAUR CAKE CASES"
+        ]
+    },
+    {
+        "items": [
+            "48187"
+        ],
+        "freq": 600,
+        "itemset_size": 1,
+        "support": 0.030344409042633896,
+        "product_names": [
+            "DOORMAT NEW ENGLAND"
+        ]
+    },
+    {
+        "items": [
+            "22698",
+            "22699"
+        ],
+        "freq": 598,
+        "itemset_size": 2,
+        "support": 0.030243261012491782,
+        "product_names": [
+            "PINK REGENCY TEACUP AND SAUCER",
+            "ROSES REGENCY TEACUP AND SAUCER"
+        ]
+    },
+    {
+        "items": [
+            "23200"
+        ],
+        "freq": 595,
+        "itemset_size": 1,
+        "support": 0.030091538967278612,
+        "product_names": [
+            "JUMBO BAG PEARS"
+        ]
+    }
+]

@@ -1,0 +1,14 @@
+{
+    "total_baskets": 19773,
+    "verified_itemsets": 143,
+    "verified_rules": 14,
+    "frequent_singletons": 133,
+    "frequent_pairs": 10,
+    "product_catalog_size": 3799,
+    "itemset_completeness": "PASS",
+    "rule_completeness": "PASS",
+    "support_verification": "PASS",
+    "confidence_verification": "PASS",
+    "lift_verification": "PASS",
+    "status": "PASS"
+}

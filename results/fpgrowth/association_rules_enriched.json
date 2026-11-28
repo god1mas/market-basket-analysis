@@ -1,0 +1,282 @@
+[
+    {
+        "antecedent": [
+            "22698"
+        ],
+        "consequent": [
+            "22697"
+        ],
+        "frequency": 632,
+        "support": 0.031962777524907705,
+        "confidence": 0.8261437908496732,
+        "lift": 16.125706985657047,
+        "antecedent_names": [
+            "PINK REGENCY TEACUP AND SAUCER"
+        ],
+        "consequent_names": [
+            "GREEN REGENCY TEACUP AND SAUCER"
+        ],
+        "antecedent_frequency": 765,
+        "consequent_frequency": 1013
+    },
+    {
+        "antecedent": [
+            "22697"
+        ],
+        "consequent": [
+            "22698"
+        ],
+        "frequency": 632,
+        "support": 0.031962777524907705,
+        "confidence": 0.6238894373149062,
+        "lift": 16.125706985657047,
+        "antecedent_names": [
+            "GREEN REGENCY TEACUP AND SAUCER"
+        ],
+        "consequent_names": [
+            "PINK REGENCY TEACUP AND SAUCER"
+        ],
+        "antecedent_frequency": 1013,
+        "consequent_frequency": 765
+    },
+    {
+        "antecedent": [
+            "22698"
+        ],
+        "consequent": [
+            "22699"
+        ],
+        "frequency": 598,
+        "support": 0.030243261012491782,
+        "confidence": 0.7816993464052288,
+        "lift": 14.513184203258767,
+        "antecedent_names": [
+            "PINK REGENCY TEACUP AND SAUCER"
+        ],
+        "consequent_names": [
+            "ROSES REGENCY TEACUP AND SAUCER"
+        ],
+        "antecedent_frequency": 765,
+        "consequent_frequency": 1065
+    },
+    {
+        "antecedent": [
+            "22699"
+        ],
+        "consequent": [
+            "22698"
+        ],
+        "frequency": 598,
+        "support": 0.030243261012491782,
+        "confidence": 0.5615023474178403,
+        "lift": 14.513184203258767,
+        "antecedent_names": [
+            "ROSES REGENCY TEACUP AND SAUCER"
+        ],
+        "consequent_names": [
+            "PINK REGENCY TEACUP AND SAUCER"
+        ],
+        "antecedent_frequency": 1065,
+        "consequent_frequency": 765
+    },
+    {
+        "antecedent": [
+            "22697"
+        ],
+        "consequent": [
+            "22699"
+        ],
+        "frequency": 767,
+        "support": 0.03879026955950033,
+        "confidence": 0.7571569595261599,
+        "lift": 14.057525409118083,
+        "antecedent_names": [
+            "GREEN REGENCY TEACUP AND SAUCER"
+        ],
+        "consequent_names": [
+            "ROSES REGENCY TEACUP AND SAUCER"
+        ],
+        "antecedent_frequency": 1013,
+        "consequent_frequency": 1065
+    },
+    {
+        "antecedent": [
+            "22699"
+        ],
+        "consequent": [
+            "22697"
+        ],
+        "frequency": 767,
+        "support": 0.03879026955950033,
+        "confidence": 0.72018779342723,
+        "lift": 14.057525409118083,
+        "antecedent_names": [
+            "ROSES REGENCY TEACUP AND SAUCER"
+        ],
+        "consequent_names": [
+            "GREEN REGENCY TEACUP AND SAUCER"
+        ],
+        "antecedent_frequency": 1065,
+        "consequent_frequency": 1013
+    },
+    {
+        "antecedent": [
+            "22727"
+        ],
+        "consequent": [
+            "22726"
+        ],
+        "frequency": 640,
+        "support": 0.03236736964547615,
+        "confidence": 0.6089438629876308,
+        "lift": 12.286374492708596,
+        "antecedent_names": [
+            "ALARM CLOCK BAKELIKE RED"
+        ],
+        "consequent_names": [
+            "ALARM CLOCK BAKELIKE GREEN"
+        ],
+        "antecedent_frequency": 1051,
+        "consequent_frequency": 980
+    },
+    {
+        "antecedent": [
+            "22726"
+        ],
+        "consequent": [
+            "22727"
+        ],
+        "frequency": 640,
+        "support": 0.03236736964547615,
+        "confidence": 0.6530612244897959,
+        "lift": 12.286374492708594,
+        "antecedent_names": [
+            "ALARM CLOCK BAKELIKE GREEN"
+        ],
+        "consequent_names": [
+            "ALARM CLOCK BAKELIKE RED"
+        ],
+        "antecedent_frequency": 980,
+        "consequent_frequency": 1051
+    },
+    {
+        "antecedent": [
+            "22384"
+        ],
+        "consequent": [
+            "20725"
+        ],
+        "frequency": 606,
+        "support": 0.030647853133060232,
+        "confidence": 0.5559633027522936,
+        "lift": 7.024321012984729,
+        "antecedent_names": [
+            "LUNCH BAG PINK POLKADOT"
+        ],
+        "consequent_names": [
+            "LUNCH BAG RED RETROSPOT"
+        ],
+        "antecedent_frequency": 1090,
+        "consequent_frequency": 1565
+    },
+    {
+        "antecedent": [
+            "22383"
+        ],
+        "consequent": [
+            "20725"
+        ],
+        "frequency": 655,
+        "support": 0.033125979871542005,
+        "confidence": 0.5101246105919003,
+        "lift": 6.445171837209997,
+        "antecedent_names": [
+            "LUNCH BAG SUKI DESIGN"
+        ],
+        "consequent_names": [
+            "LUNCH BAG RED RETROSPOT"
+        ],
+        "antecedent_frequency": 1284,
+        "consequent_frequency": 1565
+    },
+    {
+        "antecedent": [
+            "22386"
+        ],
+        "consequent": [
+            "85099B"
+        ],
+        "frequency": 825,
+        "support": 0.0417235624336216,
+        "confidence": 0.6773399014778325,
+        "lift": 6.411221575835894,
+        "antecedent_names": [
+            "JUMBO BAG PINK POLKADOT"
+        ],
+        "consequent_names": [
+            "JUMBO BAG RED RETROSPOT"
+        ],
+        "antecedent_frequency": 1218,
+        "consequent_frequency": 2089
+    },
+    {
+        "antecedent": [
+            "20727"
+        ],
+        "consequent": [
+            "20725"
+        ],
+        "frequency": 641,
+        "support": 0.03241794366054721,
+        "confidence": 0.5035349567949725,
+        "lift": 6.361914824732902,
+        "antecedent_names": [
+            "LUNCH BAG  BLACK SKULL."
+        ],
+        "consequent_names": [
+            "LUNCH BAG RED RETROSPOT"
+        ],
+        "antecedent_frequency": 1273,
+        "consequent_frequency": 1565
+    },
+    {
+        "antecedent": [
+            "21931"
+        ],
+        "consequent": [
+            "85099B"
+        ],
+        "frequency": 724,
+        "support": 0.0366155869114449,
+        "confidence": 0.6114864864864865,
+        "lift": 5.787899615747868,
+        "antecedent_names": [
+            "JUMBO STORAGE BAG SUKI"
+        ],
+        "consequent_names": [
+            "JUMBO BAG RED RETROSPOT"
+        ],
+        "antecedent_frequency": 1184,
+        "consequent_frequency": 2089
+    },
+    {
+        "antecedent": [
+            "22411"
+        ],
+        "consequent": [
+            "85099B"
+        ],
+        "frequency": 680,
+        "support": 0.03439033024831841,
+        "confidence": 0.5787234042553191,
+        "lift": 5.477787397003554,
+        "antecedent_names": [
+            "JUMBO SHOPPER VINTAGE RED PAISLEY"
+        ],
+        "consequent_names": [
+            "JUMBO BAG RED RETROSPOT"
+        ],
+        "antecedent_frequency": 1175,
+        "consequent_frequency": 2089
+    }
+]

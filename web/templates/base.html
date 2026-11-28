@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{{ title }} | BasketInsight</title>
+
+    <link rel="icon" type="image/svg+xml"
+          href="{{ url_for('static', filename='images/logo.svg', v=2) }}">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/final.css') }}">
+
+    {% block head %}{% endblock %}
+</head>
+<body>
+
+    <div class="app-layout">
+
+        <aside class="sidebar">
+
+            <a href="/" class="brand">
+                <img src="{{ url_for('static', filename='images/logo.svg') }}"
+                     alt="BasketInsight logo">
+
+                <div>
+                    <strong>BasketInsight</strong>
+                    <span>Market Basket Analytics</span>
+                </div>
+            </a>
+
+            <nav class="navigation" aria-label="Main navigation">
+
+                <p class="nav-heading">WORKSPACE</p>
+
+                {% for item in navigation %}
+                <a href="{{ item.path }}"
+                   class="nav-link {% if request.path == item.path %}active{% endif %}"
+                   {% if request.path == item.path %}aria-current="page"{% endif %}>
+
+                    <svg viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor" stroke-width="1.7"
+                         stroke-linecap="round" stroke-linejoin="round"
+                         aria-hidden="true">
+                        <path d="{{ item.icon }}"/>
+                    </svg>
+
+                    <span>{{ item.label }}</span>
+                </a>
+                {% endfor %}
+
+            </nav>
+
+            <div class="sidebar-footer">
+                <strong>Kelompok 4 - TI Unesa</strong>
+                <span>Projek Akhir Big Data</span>
+            </div>
+
+        </aside>
+
+        <div class="main-layout">
+
+            <header class="topbar">
+
+                <div class="breadcrumb">
+                    <span>Workspace</span>
+                    <span>/</span>
+                    <strong>{{ title }}</strong>
+                </div>
+
+                <div class="connection-status" aria-live="polite">
+                    <span class="status-dot" id="status-dot"></span>
+                    <span id="database-status">Checking database...</span>
+                </div>
+
+            </header>
+
+            <main class="main-content">
+
+                <section class="page-heading">
+                    <h1>{{ title }}</h1>
+                    <p>{{ description }}</p>
+                </section>
+
+                {% block content %}{% endblock %}
+
+            </main>
+
+            <footer class="main-footer">
+                <span>BasketInsight</span>
+                <span>Kelompok 4 &middot; Universitas Negeri Surabaya</span>
+            </footer>
+
+        </div>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}" defer></script>
+
+    {% block scripts %}{% endblock %}
+
+</body>
+</html>

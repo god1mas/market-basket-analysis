@@ -1,0 +1,76 @@
+{
+    "total_figures": 10,
+    "figures": [
+        {
+            "filename": "01-data-cleaning.png",
+            "width": 2971,
+            "height": 1319,
+            "dpi": 300,
+            "size_bytes": 112046
+        },
+        {
+            "filename": "02-top-products.png",
+            "width": 2960,
+            "height": 1919,
+            "dpi": 300,
+            "size_bytes": 202414
+        },
+        {
+            "filename": "03-monthly-transactions.png",
+            "width": 3269,
+            "height": 1509,
+            "dpi": 300,
+            "size_bytes": 183883
+        },
+        {
+            "filename": "04-country-transactions.png",
+            "width": 2971,
+            "height": 1919,
+            "dpi": 300,
+            "size_bytes": 125595
+        },
+        {
+            "filename": "05-basket-distribution.png",
+            "width": 2669,
+            "height": 1469,
+            "dpi": 300,
+            "size_bytes": 100886
+        },
+        {
+            "filename": "06-top-revenue-products.png",
+            "width": 2960,
+            "height": 1919,
+            "dpi": 300,
+            "size_bytes": 201285
+        },
+        {
+            "filename": "07-support-experiments.png",
+            "width": 3867,
+            "height": 1337,
+            "dpi": 300,
+            "size_bytes": 233782
+        },
+        {
+            "filename": "08-confidence-experiments.png",
+            "width": 2369,
+            "height": 1469,
+            "dpi": 300,
+            "size_bytes": 87210
+        },
+        {
+            "filename": "09-scalability-experiments.png",
+            "width": 2670,
+            "height": 1469,
+            "dpi": 300,
+            "size_bytes": 147844
+        },
+        {
+            "filename": "10-top-association-rules.png",
+            "width": 2971,
+            "height": 1919,
+            "dpi": 300,
+            "size_bytes": 136702
+        }
+    ],
+    "status": "PASS"
+}

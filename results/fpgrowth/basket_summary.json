@@ -1,0 +1,32 @@
+{
+    "input_rows": 522540,
+    "unique_invoice_product_pairs": 517290,
+    "basket_statistics": {
+        "total_baskets": 19773,
+        "unique_invoices": 19773,
+        "min_basket_size": 1,
+        "max_basket_size": 1106,
+        "avg_basket_size": 26.1614,
+        "total_items": 517290,
+        "size_percentiles": [
+            15,
+            75,
+            218
+        ],
+        "single_item_baskets": 1500,
+        "multi_item_baskets": 18273
+    },
+    "invalid_baskets": 0,
+    "basket_distribution": {
+        "6": 2096,
+        "4": 4994,
+        "2": 2854,
+        "5": 5327,
+        "3": 3002,
+        "1": 1500
+    },
+    "single_item_baskets_included": true,
+    "source": "hdfs://127.0.0.1:9000/market-basket-analysis/processed/online_retail_cleaned",
+    "output_path": "hdfs://127.0.0.1:9000/market-basket-analysis/processed/market_baskets",
+    "status": "PASS"
+}

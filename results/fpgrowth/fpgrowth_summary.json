@@ -1,0 +1,24 @@
+{
+    "algorithm": "FP-Growth",
+    "spark_version": "3.5.6",
+    "total_baskets": 19773,
+    "min_support": 0.03,
+    "min_confidence": 0.5,
+    "num_partitions": 4,
+    "frequent_itemsets": 143,
+    "association_rules": 14,
+    "max_itemset_size": 2,
+    "itemset_size_distribution": {
+        "1": 133,
+        "2": 10
+    },
+    "positive_lift_rules": 14,
+    "average_confidence": 0.6406969589126621,
+    "average_lift": 10.819564174642853,
+    "max_lift": 16.125706985657047,
+    "training_seconds": 5.2279,
+    "rule_generation_seconds": 1.7299,
+    "total_computation_seconds": 6.9578,
+    "source": "hdfs://127.0.0.1:9000/market-basket-analysis/processed/market_baskets",
+    "status": "PASS"
+}

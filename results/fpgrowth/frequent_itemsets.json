@@ -1,0 +1,1156 @@
+[
+    {
+        "items": [
+            "85123A"
+        ],
+        "freq": 2265,
+        "itemset_size": 1,
+        "support": 0.11455014413594296
+    },
+    {
+        "items": [
+            "85099B"
+        ],
+        "freq": 2089,
+        "itemset_size": 1,
+        "support": 0.10564911748343701
+    },
+    {
+        "items": [
+            "22423"
+        ],
+        "freq": 1988,
+        "itemset_size": 1,
+        "support": 0.10054114196126031
+    },
+    {
+        "items": [
+            "47566"
+        ],
+        "freq": 1685,
+        "itemset_size": 1,
+        "support": 0.08521721539473019
+    },
+    {
+        "items": [
+            "20725"
+        ],
+        "freq": 1565,
+        "itemset_size": 1,
+        "support": 0.0791483335862034
+    },
+    {
+        "items": [
+            "84879"
+        ],
+        "freq": 1455,
+        "itemset_size": 1,
+        "support": 0.0735851919283872
+    },
+    {
+        "items": [
+            "22197"
+        ],
+        "freq": 1392,
+        "itemset_size": 1,
+        "support": 0.07039902897891064
+    },
+    {
+        "items": [
+            "22720"
+        ],
+        "freq": 1385,
+        "itemset_size": 1,
+        "support": 0.07004501087341324
+    },
+    {
+        "items": [
+            "21212"
+        ],
+        "freq": 1320,
+        "itemset_size": 1,
+        "support": 0.06675769989379457
+    },
+    {
+        "items": [
+            "22383"
+        ],
+        "freq": 1284,
+        "itemset_size": 1,
+        "support": 0.06493703535123653
+    },
+    {
+        "items": [
+            "20727"
+        ],
+        "freq": 1273,
+        "itemset_size": 1,
+        "support": 0.06438072118545492
+    },
+    {
+        "items": [
+            "22457"
+        ],
+        "freq": 1249,
+        "itemset_size": 1,
+        "support": 0.06316694482374956
+    },
+    {
+        "items": [
+            "23203"
+        ],
+        "freq": 1231,
+        "itemset_size": 1,
+        "support": 0.06225661255247054
+    },
+    {
+        "items": [
+            "22386"
+        ],
+        "freq": 1218,
+        "itemset_size": 1,
+        "support": 0.061599150356546804
+    },
+    {
+        "items": [
+            "22469"
+        ],
+        "freq": 1201,
+        "itemset_size": 1,
+        "support": 0.060739392100338845
+    },
+    {
+        "items": [
+            "21931"
+        ],
+        "freq": 1184,
+        "itemset_size": 1,
+        "support": 0.059879633844130885
+    },
+    {
+        "items": [
+            "22411"
+        ],
+        "freq": 1175,
+        "itemset_size": 1,
+        "support": 0.05942446770849138
+    },
+    {
+        "items": [
+            "22961"
+        ],
+        "freq": 1162,
+        "itemset_size": 1,
+        "support": 0.058767005512567645
+    },
+    {
+        "items": [
+            "22086"
+        ],
+        "freq": 1160,
+        "itemset_size": 1,
+        "support": 0.05866585748242553
+    },
+    {
+        "items": [
+            "22382"
+        ],
+        "freq": 1157,
+        "itemset_size": 1,
+        "support": 0.05851413543721236
+    },
+    {
+        "items": [
+            "20728"
+        ],
+        "freq": 1150,
+        "itemset_size": 1,
+        "support": 0.058160117331714965
+    },
+    {
+        "items": [
+            "23298"
+        ],
+        "freq": 1146,
+        "itemset_size": 1,
+        "support": 0.05795782127143074
+    },
+    {
+        "items": [
+            "22960"
+        ],
+        "freq": 1132,
+        "itemset_size": 1,
+        "support": 0.057249785060435945
+    },
+    {
+        "items": [
+            "22666"
+        ],
+        "freq": 1111,
+        "itemset_size": 1,
+        "support": 0.05618773074394376
+    },
+    {
+        "items": [
+            "82482"
+        ],
+        "freq": 1100,
+        "itemset_size": 1,
+        "support": 0.05563141657816214
+    },
+    {
+        "items": [
+            "23209"
+        ],
+        "freq": 1098,
+        "itemset_size": 1,
+        "support": 0.055530268548020026
+    },
+    {
+        "items": [
+            "22384"
+        ],
+        "freq": 1090,
+        "itemset_size": 1,
+        "support": 0.05512567642745157
+    },
+    {
+        "items": [
+            "22993"
+        ],
+        "freq": 1073,
+        "itemset_size": 1,
+        "support": 0.05426591817124361
+    },
+    {
+        "items": [
+            "22699"
+        ],
+        "freq": 1065,
+        "itemset_size": 1,
+        "support": 0.053861326050675166
+    },
+    {
+        "items": [
+            "22727"
+        ],
+        "freq": 1051,
+        "itemset_size": 1,
+        "support": 0.05315328983968037
+    },
+    {
+        "items": [
+            "22178"
+        ],
+        "freq": 1037,
+        "itemset_size": 1,
+        "support": 0.05244525362868558
+    },
+    {
+        "items": [
+            "23206"
+        ],
+        "freq": 1036,
+        "itemset_size": 1,
+        "support": 0.05239467961361453
+    },
+    {
+        "items": [
+            "20724"
+        ],
+        "freq": 1032,
+        "itemset_size": 1,
+        "support": 0.0521923835533303
+    },
+    {
+        "items": [
+            "20726"
+        ],
+        "freq": 1017,
+        "itemset_size": 1,
+        "support": 0.051433773327264454
+    },
+    {
+        "items": [
+            "22697"
+        ],
+        "freq": 1013,
+        "itemset_size": 1,
+        "support": 0.05123147726698023
+    },
+    {
+        "items": [
+            "23084"
+        ],
+        "freq": 994,
+        "itemset_size": 1,
+        "support": 0.050270570980630154
+    },
+    {
+        "items": [
+            "21080"
+        ],
+        "freq": 986,
+        "itemset_size": 1,
+        "support": 0.0498659788600617
+    },
+    {
+        "items": [
+            "22726"
+        ],
+        "freq": 980,
+        "itemset_size": 1,
+        "support": 0.04956253476963536
+    },
+    {
+        "items": [
+            "23199"
+        ],
+        "freq": 978,
+        "itemset_size": 1,
+        "support": 0.04946138673949325
+    },
+    {
+        "items": [
+            "82494L"
+        ],
+        "freq": 971,
+        "itemset_size": 1,
+        "support": 0.049107368633995854
+    },
+    {
+        "items": [
+            "22139"
+        ],
+        "freq": 962,
+        "itemset_size": 1,
+        "support": 0.04865220249835635
+    },
+    {
+        "items": [
+            "22077"
+        ],
+        "freq": 955,
+        "itemset_size": 1,
+        "support": 0.04829818439285895
+    },
+    {
+        "items": [
+            "22138"
+        ],
+        "freq": 934,
+        "itemset_size": 1,
+        "support": 0.04723613007636676
+    },
+    {
+        "items": [
+            "85099C"
+        ],
+        "freq": 933,
+        "itemset_size": 1,
+        "support": 0.04718555606129571
+    },
+    {
+        "items": [
+            "21790"
+        ],
+        "freq": 926,
+        "itemset_size": 1,
+        "support": 0.04683153795579831
+    },
+    {
+        "items": [
+            "22470"
+        ],
+        "freq": 925,
+        "itemset_size": 1,
+        "support": 0.046780963940727255
+    },
+    {
+        "items": [
+            "23301"
+        ],
+        "freq": 913,
+        "itemset_size": 1,
+        "support": 0.046174075759874575
+    },
+    {
+        "items": [
+            "23201"
+        ],
+        "freq": 906,
+        "itemset_size": 1,
+        "support": 0.04582005765437718
+    },
+    {
+        "items": [
+            "84946"
+        ],
+        "freq": 905,
+        "itemset_size": 1,
+        "support": 0.04576948363930612
+    },
+    {
+        "items": [
+            "22629"
+        ],
+        "freq": 900,
+        "itemset_size": 1,
+        "support": 0.04551661356395084
+    },
+    {
+        "items": [
+            "22355"
+        ],
+        "freq": 882,
+        "itemset_size": 1,
+        "support": 0.04460628129267182
+    },
+    {
+        "items": [
+            "20914"
+        ],
+        "freq": 880,
+        "itemset_size": 1,
+        "support": 0.044505133262529716
+    },
+    {
+        "items": [
+            "23202"
+        ],
+        "freq": 879,
+        "itemset_size": 1,
+        "support": 0.044454559247458655
+    },
+    {
+        "items": [
+            "23245"
+        ],
+        "freq": 873,
+        "itemset_size": 1,
+        "support": 0.044151115157032315
+    },
+    {
+        "items": [
+            "21034"
+        ],
+        "freq": 871,
+        "itemset_size": 1,
+        "support": 0.0440499671268902
+    },
+    {
+        "items": [
+            "21977"
+        ],
+        "freq": 869,
+        "itemset_size": 1,
+        "support": 0.04394881909674809
+    },
+    {
+        "items": [
+            "21929"
+        ],
+        "freq": 865,
+        "itemset_size": 1,
+        "support": 0.04374652303646386
+    },
+    {
+        "items": [
+            "20712"
+        ],
+        "freq": 863,
+        "itemset_size": 1,
+        "support": 0.04364537500632175
+    },
+    {
+        "items": [
+            "22112"
+        ],
+        "freq": 858,
+        "itemset_size": 1,
+        "support": 0.04339250493096647
+    },
+    {
+        "items": [
+            "22630"
+        ],
+        "freq": 850,
+        "itemset_size": 1,
+        "support": 0.042987912810398016
+    },
+    {
+        "items": [
+            "21731"
+        ],
+        "freq": 849,
+        "itemset_size": 1,
+        "support": 0.04293733879532696
+    },
+    {
+        "items": [
+            "21181"
+        ],
+        "freq": 845,
+        "itemset_size": 1,
+        "support": 0.042735042735042736
+    },
+    {
+        "items": [
+            "22722"
+        ],
+        "freq": 834,
+        "itemset_size": 1,
+        "support": 0.042178728569261116
+    },
+    {
+        "items": [
+            "20719"
+        ],
+        "freq": 833,
+        "itemset_size": 1,
+        "support": 0.042128154554190056
+    },
+    {
+        "items": [
+            "21232"
+        ],
+        "freq": 831,
+        "itemset_size": 1,
+        "support": 0.04202700652404794
+    },
+    {
+        "items": [
+            "84991"
+        ],
+        "freq": 828,
+        "itemset_size": 1,
+        "support": 0.041875284478834776
+    },
+    {
+        "items": [
+            "22386",
+            "85099B"
+        ],
+        "freq": 825,
+        "itemset_size": 2,
+        "support": 0.0417235624336216
+    },
+    {
+        "items": [
+            "85099F"
+        ],
+        "freq": 822,
+        "itemset_size": 1,
+        "support": 0.041571840388408436
+    },
+    {
+        "items": [
+            "22910"
+        ],
+        "freq": 820,
+        "itemset_size": 1,
+        "support": 0.04147069235826632
+    },
+    {
+        "items": [
+            "21175"
+        ],
+        "freq": 809,
+        "itemset_size": 1,
+        "support": 0.0409143781924847
+    },
+    {
+        "items": [
+            "21928"
+        ],
+        "freq": 806,
+        "itemset_size": 1,
+        "support": 0.04076265614727153
+    },
+    {
+        "items": [
+            "22090"
+        ],
+        "freq": 798,
+        "itemset_size": 1,
+        "support": 0.04035806402670308
+    },
+    {
+        "items": [
+            "22728"
+        ],
+        "freq": 783,
+        "itemset_size": 1,
+        "support": 0.03959945380063723
+    },
+    {
+        "items": [
+            "23355"
+        ],
+        "freq": 782,
+        "itemset_size": 1,
+        "support": 0.03954887978556618
+    },
+    {
+        "items": [
+            "21754"
+        ],
+        "freq": 777,
+        "itemset_size": 1,
+        "support": 0.0392960097102109
+    },
+    {
+        "items": [
+            "22558"
+        ],
+        "freq": 772,
+        "itemset_size": 1,
+        "support": 0.03904313963485561
+    },
+    {
+        "items": [
+            "22111"
+        ],
+        "freq": 771,
+        "itemset_size": 1,
+        "support": 0.03899256561978456
+    },
+    {
+        "items": [
+            "22697",
+            "22699"
+        ],
+        "freq": 767,
+        "itemset_size": 2,
+        "support": 0.03879026955950033
+    },
+    {
+        "items": [
+            "22698"
+        ],
+        "freq": 765,
+        "itemset_size": 1,
+        "support": 0.03868912152935822
+    },
+    {
+        "items": [
+            "23300"
+        ],
+        "freq": 758,
+        "itemset_size": 1,
+        "support": 0.038335103423860824
+    },
+    {
+        "items": [
+            "22379"
+        ],
+        "freq": 748,
+        "itemset_size": 1,
+        "support": 0.03782936327315026
+    },
+    {
+        "items": [
+            "22356"
+        ],
+        "freq": 742,
+        "itemset_size": 1,
+        "support": 0.03752591918272392
+    },
+    {
+        "items": [
+            "21733"
+        ],
+        "freq": 741,
+        "itemset_size": 1,
+        "support": 0.03747534516765286
+    },
+    {
+        "items": [
+            "23207"
+        ],
+        "freq": 740,
+        "itemset_size": 1,
+        "support": 0.037424771152581804
+    },
+    {
+        "items": [
+            "22326"
+        ],
+        "freq": 732,
+        "itemset_size": 1,
+        "support": 0.03702017903201335
+    },
+    {
+        "items": [
+            "23284"
+        ],
+        "freq": 728,
+        "itemset_size": 1,
+        "support": 0.036817882971729124
+    },
+    {
+        "items": [
+            "84978"
+        ],
+        "freq": 728,
+        "itemset_size": 1,
+        "support": 0.036817882971729124
+    },
+    {
+        "items": [
+            "21931",
+            "85099B"
+        ],
+        "freq": 724,
+        "itemset_size": 2,
+        "support": 0.0366155869114449
+    },
+    {
+        "items": [
+            "21166"
+        ],
+        "freq": 723,
+        "itemset_size": 1,
+        "support": 0.036565012896373844
+    },
+    {
+        "items": [
+            "20723"
+        ],
+        "freq": 722,
+        "itemset_size": 1,
+        "support": 0.036514438881302784
+    },
+    {
+        "items": [
+            "23344"
+        ],
+        "freq": 716,
+        "itemset_size": 1,
+        "support": 0.03621099479087645
+    },
+    {
+        "items": [
+            "22624"
+        ],
+        "freq": 711,
+        "itemset_size": 1,
+        "support": 0.035958124715521164
+    },
+    {
+        "items": [
+            "22659"
+        ],
+        "freq": 707,
+        "itemset_size": 1,
+        "support": 0.03575582865523694
+    },
+    {
+        "items": [
+            "21930"
+        ],
+        "freq": 705,
+        "itemset_size": 1,
+        "support": 0.035654680625094824
+    },
+    {
+        "items": [
+            "22554"
+        ],
+        "freq": 704,
+        "itemset_size": 1,
+        "support": 0.03560410661002377
+    },
+    {
+        "items": [
+            "20685"
+        ],
+        "freq": 696,
+        "itemset_size": 1,
+        "support": 0.03519951448945532
+    },
+    {
+        "items": [
+            "84380"
+        ],
+        "freq": 688,
+        "itemset_size": 1,
+        "support": 0.034794922368886864
+    },
+    {
+        "items": [
+            "22385"
+        ],
+        "freq": 686,
+        "itemset_size": 1,
+        "support": 0.03469377433874475
+    },
+    {
+        "items": [
+            "82484"
+        ],
+        "freq": 685,
+        "itemset_size": 1,
+        "support": 0.0346432003236737
+    },
+    {
+        "items": [
+            "84378"
+        ],
+        "freq": 685,
+        "itemset_size": 1,
+        "support": 0.0346432003236737
+    },
+    {
+        "items": [
+            "22662"
+        ],
+        "freq": 682,
+        "itemset_size": 1,
+        "support": 0.034491478278460524
+    },
+    {
+        "items": [
+            "22467"
+        ],
+        "freq": 681,
+        "itemset_size": 1,
+        "support": 0.03444090426338947
+    },
+    {
+        "items": [
+            "22411",
+            "85099B"
+        ],
+        "freq": 680,
+        "itemset_size": 2,
+        "support": 0.03439033024831841
+    },
+    {
+        "items": [
+            "85152"
+        ],
+        "freq": 677,
+        "itemset_size": 1,
+        "support": 0.034238608203105245
+    },
+    {
+        "items": [
+            "22551"
+        ],
+        "freq": 673,
+        "itemset_size": 1,
+        "support": 0.03403631214282102
+    },
+    {
+        "items": [
+            "22907"
+        ],
+        "freq": 670,
+        "itemset_size": 1,
+        "support": 0.03388459009760785
+    },
+    {
+        "items": [
+            "22966"
+        ],
+        "freq": 670,
+        "itemset_size": 1,
+        "support": 0.03388459009760785
+    },
+    {
+        "items": [
+            "23208"
+        ],
+        "freq": 668,
+        "itemset_size": 1,
+        "support": 0.03378344206746574
+    },
+    {
+        "items": [
+            "21213"
+        ],
+        "freq": 663,
+        "itemset_size": 1,
+        "support": 0.03353057199211045
+    },
+    {
+        "items": [
+            "21915"
+        ],
+        "freq": 661,
+        "itemset_size": 1,
+        "support": 0.03342942396196834
+    },
+    {
+        "items": [
+            "79321"
+        ],
+        "freq": 661,
+        "itemset_size": 1,
+        "support": 0.03342942396196834
+    },
+    {
+        "items": [
+            "20713"
+        ],
+        "freq": 657,
+        "itemset_size": 1,
+        "support": 0.03322712790168411
+    },
+    {
+        "items": [
+            "22835"
+        ],
+        "freq": 657,
+        "itemset_size": 1,
+        "support": 0.03322712790168411
+    },
+    {
+        "items": [
+            "20725",
+            "22383"
+        ],
+        "freq": 655,
+        "itemset_size": 2,
+        "support": 0.033125979871542005
+    },
+    {
+        "items": [
+            "22865"
+        ],
+        "freq": 654,
+        "itemset_size": 1,
+        "support": 0.033075405856470945
+    },
+    {
+        "items": [
+            "22969"
+        ],
+        "freq": 646,
+        "itemset_size": 1,
+        "support": 0.03267081373590249
+    },
+    {
+        "items": [
+            "22114"
+        ],
+        "freq": 643,
+        "itemset_size": 1,
+        "support": 0.032519091690689325
+    },
+    {
+        "items": [
+            "20725",
+            "20727"
+        ],
+        "freq": 641,
+        "itemset_size": 2,
+        "support": 0.03241794366054721
+    },
+    {
+        "items": [
+            "22726",
+            "22727"
+        ],
+        "freq": 640,
+        "itemset_size": 2,
+        "support": 0.03236736964547615
+    },
+    {
+        "items": [
+            "22697",
+            "22698"
+        ],
+        "freq": 632,
+        "itemset_size": 2,
+        "support": 0.031962777524907705
+    },
+    {
+        "items": [
+            "82580"
+        ],
+        "freq": 631,
+        "itemset_size": 1,
+        "support": 0.031912203509836645
+    },
+    {
+        "items": [
+            "21755"
+        ],
+        "freq": 629,
+        "itemset_size": 1,
+        "support": 0.03181105547969453
+    },
+    {
+        "items": [
+            "23307"
+        ],
+        "freq": 629,
+        "itemset_size": 1,
+        "support": 0.03181105547969453
+    },
+    {
+        "items": [
+            "23321"
+        ],
+        "freq": 629,
+        "itemset_size": 1,
+        "support": 0.03181105547969453
+    },
+    {
+        "items": [
+            "21485"
+        ],
+        "freq": 623,
+        "itemset_size": 1,
+        "support": 0.03150761138926819
+    },
+    {
+        "items": [
+            "84755"
+        ],
+        "freq": 621,
+        "itemset_size": 1,
+        "support": 0.03140646335912608
+    },
+    {
+        "items": [
+            "22952"
+        ],
+        "freq": 619,
+        "itemset_size": 1,
+        "support": 0.031305315328983965
+    },
+    {
+        "items": [
+            "20972"
+        ],
+        "freq": 616,
+        "itemset_size": 1,
+        "support": 0.0311535932837708
+    },
+    {
+        "items": [
+            "48138"
+        ],
+        "freq": 616,
+        "itemset_size": 1,
+        "support": 0.0311535932837708
+    },
+    {
+        "items": [
+            "84992"
+        ],
+        "freq": 615,
+        "itemset_size": 1,
+        "support": 0.031103019268699742
+    },
+    {
+        "items": [
+            "22083"
+        ],
+        "freq": 610,
+        "itemset_size": 1,
+        "support": 0.03085014919334446
+    },
+    {
+        "items": [
+            "22909"
+        ],
+        "freq": 610,
+        "itemset_size": 1,
+        "support": 0.03085014919334446
+    },
+    {
+        "items": [
+            "22621"
+        ],
+        "freq": 609,
+        "itemset_size": 1,
+        "support": 0.030799575178273402
+    },
+    {
+        "items": [
+            "82583"
+        ],
+        "freq": 609,
+        "itemset_size": 1,
+        "support": 0.030799575178273402
+    },
+    {
+        "items": [
+            "21791"
+        ],
+        "freq": 607,
+        "itemset_size": 1,
+        "support": 0.03069842714813129
+    },
+    {
+        "items": [
+            "20725",
+            "22384"
+        ],
+        "freq": 606,
+        "itemset_size": 2,
+        "support": 0.030647853133060232
+    },
+    {
+        "items": [
+            "82486"
+        ],
+        "freq": 605,
+        "itemset_size": 1,
+        "support": 0.030597279117989176
+    },
+    {
+        "items": [
+            "21914"
+        ],
+        "freq": 603,
+        "itemset_size": 1,
+        "support": 0.030496131087847066
+    },
+    {
+        "items": [
+            "84970S"
+        ],
+        "freq": 603,
+        "itemset_size": 1,
+        "support": 0.030496131087847066
+    },
+    {
+        "items": [
+            "21975"
+        ],
+        "freq": 601,
+        "itemset_size": 1,
+        "support": 0.030394983057704952
+    },
+    {
+        "items": [
+            "48187"
+        ],
+        "freq": 600,
+        "itemset_size": 1,
+        "support": 0.030344409042633896
+    },
+    {
+        "items": [
+            "22698",
+            "22699"
+        ],
+        "freq": 598,
+        "itemset_size": 2,
+        "support": 0.030243261012491782
+    },
+    {
+        "items": [
+            "23200"
+        ],
+        "freq": 595,
+        "itemset_size": 1,
+        "support": 0.030091538967278612
+    }
+]

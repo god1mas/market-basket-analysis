@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+
+# Dataset
+/data/raw/
+/data/processed/
+*.parquet
+
+# Hadoop and Spark runtime
+*.log
+*.pid
+spark-warehouse/
+metastore_db/
+derby.log
+hdfs-market-basket/
+
+# Temporary files and backups
+*.bak
+*.tmp
+*.backup
+basketinsight-phase12-backup-*/
+backups/
+_backup*/
+
+# Editor and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Other dependencies
+node_modules/
+
+# Private documentation (review before publishing)
+/docs/screenshots/

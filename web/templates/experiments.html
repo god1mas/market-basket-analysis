@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="final-stack">
+    <section class="metric-grid pattern-metrics final-metrics">
+        {% for label, value in [('Configurations', parameters|length + scales|length), ('Measured Runs', runs|length), ('Verification', verification.status)] %}
+        <article class="panel metric-card"><span class="metric-label">{{ label }}</span><strong class="metric-value">{{ display(value) }}</strong></article>
+        {% endfor %}
+    </section>
+    <section class="panel"><h2>Experiment Setup</h2><p>Setiap konfigurasi diuji tiga kali. Waktu yang ditampilkan adalah median training, materialisasi itemset, dan penghitungan rules, tidak termasuk startup Spark, pembacaan HDFS, dan ekspor.</p><p class="small-note">Baseline: Support {{ display(model.min_support, 'percent') }} · Confidence {{ display(model.min_confidence, 'percent') }}. Eksperimen skala menggunakan subset keranjang yang bersarang dan deterministik pada satu mesin.</p></section>
+    <div class="final-grid">
+        {% for id, name, note in [
+            ('support-count','Minimum Support — Pattern Count','Jumlah frequent itemsets dan association rules pada confidence baseline.'),
+            ('support-time','Minimum Support — Runtime','Median waktu komputasi untuk setiap minimum support.'),
+            ('confidence-count','Minimum Confidence — Rule Count','Jumlah association rules pada support baseline.'),
+            ('scale-time','Dataset Scale — Runtime','Median waktu komputasi pada skala keranjang yang berbeda.')
+        ] %}
+        <section class="panel"><h2>{{ name }}</h2><p>{{ note }}</p><div class="chart-container"><canvas id="{{ id }}" role="img" aria-label="{{ name }}"></canvas></div></section>
+        {% endfor %}
+    </div>
+    {% for heading, rows, scale in [('Parameter Experiments', parameters, false), ('Scalability Experiments', scales, true)] %}
+    <section class="panel"><h2>{{ heading }}</h2><p>Ringkasan tiga repetisi per konfigurasi.</p>
+        <div class="table-wrapper final-table"><table><thead><tr><th scope="col">ID</th>{% if scale %}<th scope="col">Scale</th>{% endif %}<th scope="col">Baskets</th><th scope="col">Support</th><th scope="col">Confidence</th><th scope="col">Itemsets</th><th scope="col">Rules</th><th scope="col">Median (s)</th><th scope="col">Min–Max (s)</th><th scope="col">Avg. Lift</th></tr></thead><tbody>
+        {% for r in rows %}<tr data-experiment-row><td>{{ r.experiment_id }}</td>{% if scale %}<td>{{ r.scale_label }}</td>{% endif %}<td>{{ display(r.total_baskets) }}</td><td>{{ display(r.min_support, 'percent') }}</td><td>{{ display(r.min_confidence, 'percent') }}</td><td>{{ display(r.frequent_itemsets) }}</td><td>{{ display(r.association_rules) }}</td><td>{{ '%.4f'|format(r.median_total_seconds) }}</td><td>{{ '%.4f'|format(r.min_total_seconds) }} – {{ '%.4f'|format(r.max_total_seconds) }}</td><td>{{ display(r.avg_lift, 'decimal') if r.avg_lift is defined and r.avg_lift is not none else '—' }}</td></tr>{% endfor %}
+        </tbody></table></div>
+        {% if not scale %}<p class="small-note">Tanda — menunjukkan metrik tidak tersedia jika tidak ada rules.</p>{% endif %}
+    </section>
+    {% endfor %}
+    <section class="panel"><h2>Individual Runs</h2><p>Data waktu komputasi untuk setiap repetisi yang diukur.</p>
+        <details class="data-details"><summary>View Raw Runs ({{ runs|length }} rows)</summary>
+        <div class="table-wrapper final-table"><table><thead><tr><th scope="col">ID</th><th scope="col">Type</th><th scope="col">Repetition</th><th scope="col">Training (s)</th><th scope="col">Rules (s)</th><th scope="col">Total (s)</th></tr></thead><tbody>
+        {% for r in runs %}<tr data-experiment-run><td>{{ r.experiment_id }}</td><td>{{ r.experiment_type }}</td><td>{{ r.repetition }}</td><td>{{ '%.4f'|format(r.training_seconds) }}</td><td>{{ '%.4f'|format(r.rule_seconds) }}</td><td>{{ '%.4f'|format(r.total_seconds) }}</td></tr>{% endfor %}
+        </tbody></table></div></details>
+    </section>
+    <section class="panel"><h2>Interpretation & Limitations</h2><p>Minimum support menentukan kombinasi yang cukup sering muncul, sedangkan minimum confidence menyaring aturan yang dihasilkan tanpa mengubah frequent itemsets pada support tetap. Pengukuran skala menggambarkan kinerja pada konfigurasi mesin yang digunakan, bukan pembuktian skalabilitas cluster multi-node. Support, confidence, dan lift menilai kekuatan asosiasi historis, bukan akurasi prediksi pada data uji.</p></section>
+</div>
+<script type="application/json" id="experiment-chart-data">{{ charts|tojson }}</script>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='vendor/chart.umd.js') }}" defer></script>
+<script src="{{ url_for('static', filename='js/experiments.js') }}" defer></script>
+{% endblock %}

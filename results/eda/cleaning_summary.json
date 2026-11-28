@@ -1,0 +1,62 @@
+{
+    "original_rows": 541909,
+    "cleaned_rows": 522540,
+    "removed_rows": 19369,
+    "retention_percent": 96.43,
+    "cleaning_stages": [
+        {
+            "stage": "Remove Exact Duplicates",
+            "before": 541909,
+            "after": 536641,
+            "removed": 5268
+        },
+        {
+            "stage": "Validate Required Fields",
+            "before": 536641,
+            "after": 536641,
+            "removed": 0
+        },
+        {
+            "stage": "Remove Cancellations",
+            "before": 536641,
+            "after": 527390,
+            "removed": 9251
+        },
+        {
+            "stage": "Filter Invalid Quantity",
+            "before": 527390,
+            "after": 526054,
+            "removed": 1336
+        },
+        {
+            "stage": "Filter Invalid Price",
+            "before": 526054,
+            "after": 524878,
+            "removed": 1176
+        },
+        {
+            "stage": "Remove Non-Product Entries",
+            "before": 524878,
+            "after": 522540,
+            "removed": 2338
+        }
+    ],
+    "excluded_stock_codes": [
+        "POST",
+        "DOT",
+        "M",
+        "C2",
+        "BANK CHARGES",
+        "AMAZONFEE",
+        "S",
+        "B"
+    ],
+    "excluded_stock_prefixes": [
+        "GIFT_"
+    ],
+    "customer_id_required": false,
+    "timestamp_timezone": "UTC",
+    "raw_start_date": "2010-12-01 08:26:00",
+    "raw_end_date": "2011-12-09 12:50:00",
+    "output_path": "hdfs://127.0.0.1:9000/market-basket-analysis/processed/online_retail_cleaned"
+}

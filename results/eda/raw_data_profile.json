@@ -1,0 +1,36 @@
+{
+    "overview": {
+        "total_rows": 541909,
+        "total_columns": 8,
+        "unique_invoices": 25900,
+        "unique_stock_codes": 4070,
+        "unique_customers": 4372,
+        "unique_countries": 38
+    },
+    "missing_values": {
+        "InvoiceNo": 0,
+        "StockCode": 0,
+        "Description": 1454,
+        "Quantity": 0,
+        "InvoiceDate": 0,
+        "UnitPrice": 0,
+        "CustomerID": 135080,
+        "Country": 0
+    },
+    "total_missing_cells": 136534,
+    "duplicate_rows": 5268,
+    "quality_issues": {
+        "cancelled_rows": 9288,
+        "negative_quantity": 10624,
+        "zero_quantity": 0,
+        "negative_price": 2,
+        "zero_price": 2515,
+        "invalid_quantity": 0,
+        "invalid_price": 0,
+        "invalid_date": 0
+    },
+    "date_range": {
+        "start_date": "2010-12-01 15:26:00",
+        "end_date": "2011-12-09 19:50:00"
+    }
+}

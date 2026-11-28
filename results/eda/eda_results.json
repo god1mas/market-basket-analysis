@@ -1,0 +1,533 @@
+{
+    "overview": {
+        "total_rows": 522540,
+        "total_transactions": 19773,
+        "total_products": 3799,
+        "known_customers": 4334,
+        "total_countries": 38,
+        "total_units_sold": 5561387,
+        "total_revenue": "10247219.323000"
+    },
+    "analyses": {
+        "top_products": [
+            {
+                "StockCode": "85123A",
+                "Description": "WHITE HANGING HEART T-LIGHT HOLDER",
+                "transaction_count": 2265,
+                "units_sold": 37933
+            },
+            {
+                "StockCode": "85099B",
+                "Description": "JUMBO BAG RED RETROSPOT",
+                "transaction_count": 2089,
+                "units_sold": 48371
+            },
+            {
+                "StockCode": "22423",
+                "Description": "REGENCY CAKESTAND 3 TIER",
+                "transaction_count": 1988,
+                "units_sold": 13851
+            },
+            {
+                "StockCode": "47566",
+                "Description": "PARTY BUNTING",
+                "transaction_count": 1685,
+                "units_sold": 18283
+            },
+            {
+                "StockCode": "20725",
+                "Description": "LUNCH BAG RED RETROSPOT",
+                "transaction_count": 1565,
+                "units_sold": 19432
+            },
+            {
+                "StockCode": "84879",
+                "Description": "ASSORTED COLOUR BIRD ORNAMENT",
+                "transaction_count": 1455,
+                "units_sold": 36362
+            },
+            {
+                "StockCode": "22197",
+                "Description": "POPCORN HOLDER",
+                "transaction_count": 1392,
+                "units_sold": 56898
+            },
+            {
+                "StockCode": "22720",
+                "Description": "SET OF 3 CAKE TINS PANTRY DESIGN",
+                "transaction_count": 1385,
+                "units_sold": 7483
+            },
+            {
+                "StockCode": "21212",
+                "Description": "PACK OF 72 RETROSPOT CAKE CASES",
+                "transaction_count": 1320,
+                "units_sold": 36396
+            },
+            {
+                "StockCode": "22383",
+                "Description": "LUNCH BAG SUKI DESIGN",
+                "transaction_count": 1284,
+                "units_sold": 12518
+            }
+        ],
+        "monthly_transactions": [
+            {
+                "month": "2010-12",
+                "transactions": 1550,
+                "transaction_rows": 40826,
+                "units_sold": 357529,
+                "revenue": "775638.360000"
+            },
+            {
+                "month": "2011-01",
+                "transactions": 1081,
+                "transaction_rows": 33902,
+                "units_sold": 386738,
+                "revenue": "670380.240000"
+            },
+            {
+                "month": "2011-02",
+                "transactions": 1093,
+                "transaction_rows": 26741,
+                "units_sold": 282627,
+                "revenue": "507799.870000"
+            },
+            {
+                "month": "2011-03",
+                "transactions": 1440,
+                "transaction_rows": 35301,
+                "units_sold": 376182,
+                "revenue": "689833.510000"
+            },
+            {
+                "month": "2011-04",
+                "transactions": 1235,
+                "transaction_rows": 28743,
+                "units_sold": 307651,
+                "revenue": "515377.991000"
+            },
+            {
+                "month": "2011-05",
+                "transactions": 1668,
+                "transaction_rows": 35732,
+                "units_sold": 394653,
+                "revenue": "739953.000000"
+            },
+            {
+                "month": "2011-06",
+                "transactions": 1525,
+                "transaction_rows": 35512,
+                "units_sold": 388124,
+                "revenue": "737558.980000"
+            },
+            {
+                "month": "2011-07",
+                "transactions": 1452,
+                "transaction_rows": 38194,
+                "units_sold": 399291,
+                "revenue": "688219.341000"
+            },
+            {
+                "month": "2011-08",
+                "transactions": 1339,
+                "transaction_rows": 34107,
+                "units_sold": 420695,
+                "revenue": "724216.500000"
+            },
+            {
+                "month": "2011-09",
+                "transactions": 1818,
+                "transaction_rows": 48696,
+                "units_sold": 568701,
+                "revenue": "1028320.381000"
+            },
+            {
+                "month": "2011-10",
+                "transactions": 2005,
+                "transaction_rows": 58306,
+                "units_sold": 619597,
+                "revenue": "1103314.250000"
+            },
+            {
+                "month": "2011-11",
+                "transactions": 2751,
+                "transaction_rows": 81727,
+                "units_sold": 746952,
+                "revenue": "1452115.980000"
+            },
+            {
+                "month": "2011-12",
+                "transactions": 816,
+                "transaction_rows": 24753,
+                "units_sold": 312647,
+                "revenue": "614490.920000"
+            }
+        ],
+        "country_transactions": [
+            {
+                "Country": "United Kingdom",
+                "transactions": 17901,
+                "transaction_rows": 478874,
+                "units_sold": 4639114,
+                "revenue": "8724443.673000"
+            },
+            {
+                "Country": "Germany",
+                "transactions": 443,
+                "transaction_rows": 8643,
+                "units_sold": 118032,
+                "revenue": "205381.150000"
+            },
+            {
+                "Country": "France",
+                "transactions": 382,
+                "transaction_rows": 8085,
+                "units_sold": 111226,
+                "revenue": "184493.000000"
+            },
+            {
+                "Country": "EIRE",
+                "transactions": 282,
+                "transaction_rows": 7768,
+                "units_sold": 146896,
+                "revenue": "270850.860000"
+            },
+            {
+                "Country": "Belgium",
+                "transactions": 98,
+                "transaction_rows": 1935,
+                "units_sold": 22962,
+                "revenue": "36927.340000"
+            },
+            {
+                "Country": "Netherlands",
+                "transactions": 93,
+                "transaction_rows": 2322,
+                "units_sold": 200258,
+                "revenue": "283889.340000"
+            },
+            {
+                "Country": "Spain",
+                "transactions": 88,
+                "transaction_rows": 2417,
+                "units_sold": 27724,
+                "revenue": "55706.560000"
+            },
+            {
+                "Country": "Australia",
+                "transactions": 56,
+                "transaction_rows": 1180,
+                "units_sold": 83890,
+                "revenue": "138103.810000"
+            },
+            {
+                "Country": "Portugal",
+                "transactions": 50,
+                "transaction_rows": 1455,
+                "units_sold": 16126,
+                "revenue": "26951.110000"
+            },
+            {
+                "Country": "Switzerland",
+                "transactions": 50,
+                "transaction_rows": 1927,
+                "units_sold": 30515,
+                "revenue": "53065.600000"
+            },
+            {
+                "Country": "Finland",
+                "transactions": 40,
+                "transaction_rows": 647,
+                "units_sold": 10608,
+                "revenue": "18344.880000"
+            },
+            {
+                "Country": "Italy",
+                "transactions": 35,
+                "transaction_rows": 741,
+                "units_sold": 8067,
+                "revenue": "15820.240000"
+            },
+            {
+                "Country": "Sweden",
+                "transactions": 34,
+                "transaction_rows": 427,
+                "units_sold": 36037,
+                "revenue": "36828.830000"
+            },
+            {
+                "Country": "Norway",
+                "transactions": 32,
+                "transaction_rows": 1048,
+                "units_sold": 19276,
+                "revenue": "32454.640000"
+            },
+            {
+                "Country": "Channel Islands",
+                "transactions": 25,
+                "transaction_rows": 743,
+                "units_sold": 9481,
+                "revenue": "19997.540000"
+            },
+            {
+                "Country": "Japan",
+                "transactions": 19,
+                "transaction_rows": 321,
+                "units_sold": 26016,
+                "revenue": "37416.370000"
+            },
+            {
+                "Country": "Poland",
+                "transactions": 19,
+                "transaction_rows": 325,
+                "units_sold": 3675,
+                "revenue": "6974.650000"
+            },
+            {
+                "Country": "Denmark",
+                "transactions": 18,
+                "transaction_rows": 367,
+                "units_sold": 8193,
+                "revenue": "18211.340000"
+            },
+            {
+                "Country": "Austria",
+                "transactions": 17,
+                "transaction_rows": 384,
+                "units_sold": 4844,
+                "revenue": "8742.680000"
+            },
+            {
+                "Country": "Cyprus",
+                "transactions": 14,
+                "transaction_rows": 601,
+                "units_sold": 6338,
+                "revenue": "13167.160000"
+            },
+            {
+                "Country": "Unspecified",
+                "transactions": 13,
+                "transaction_rows": 442,
+                "units_sold": 3295,
+                "revenue": "4740.940000"
+            },
+            {
+                "Country": "Israel",
+                "transactions": 8,
+                "transaction_rows": 292,
+                "units_sold": 4406,
+                "revenue": "8129.410000"
+            },
+            {
+                "Country": "Hong Kong",
+                "transactions": 7,
+                "transaction_rows": 275,
+                "units_sold": 4708,
+                "revenue": "9744.190000"
+            },
+            {
+                "Country": "Iceland",
+                "transactions": 7,
+                "transaction_rows": 182,
+                "units_sold": 2458,
+                "revenue": "4310.000000"
+            },
+            {
+                "Country": "Canada",
+                "transactions": 5,
+                "transaction_rows": 150,
+                "units_sold": 2762,
+                "revenue": "3115.440000"
+            },
+            {
+                "Country": "Greece",
+                "transactions": 5,
+                "transaction_rows": 142,
+                "units_sold": 1550,
+                "revenue": "4425.520000"
+            },
+            {
+                "Country": "Malta",
+                "transactions": 5,
+                "transaction_rows": 109,
+                "units_sold": 958,
+                "revenue": "2070.590000"
+            },
+            {
+                "Country": "USA",
+                "transactions": 5,
+                "transaction_rows": 179,
+                "units_sold": 2458,
+                "revenue": "3580.390000"
+            },
+            {
+                "Country": "Lithuania",
+                "transactions": 4,
+                "transaction_rows": 35,
+                "units_sold": 652,
+                "revenue": "1661.060000"
+            },
+            {
+                "Country": "Singapore",
+                "transactions": 4,
+                "transaction_rows": 215,
+                "units_sold": 5234,
+                "revenue": "9120.390000"
+            },
+            {
+                "Country": "Bahrain",
+                "transactions": 3,
+                "transaction_rows": 18,
+                "units_sold": 314,
+                "revenue": "754.140000"
+            },
+            {
+                "Country": "European Community",
+                "transactions": 3,
+                "transaction_rows": 57,
+                "units_sold": 490,
+                "revenue": "1159.250000"
+            },
+            {
+                "Country": "Czech Republic",
+                "transactions": 2,
+                "transaction_rows": 24,
+                "units_sold": 670,
+                "revenue": "786.740000"
+            },
+            {
+                "Country": "United Arab Emirates",
+                "transactions": 2,
+                "transaction_rows": 67,
+                "units_sold": 981,
+                "revenue": "1864.780000"
+            },
+            {
+                "Country": "Brazil",
+                "transactions": 1,
+                "transaction_rows": 32,
+                "units_sold": 356,
+                "revenue": "1143.600000"
+            },
+            {
+                "Country": "Lebanon",
+                "transactions": 1,
+                "transaction_rows": 45,
+                "units_sold": 386,
+                "revenue": "1693.880000"
+            },
+            {
+                "Country": "RSA",
+                "transactions": 1,
+                "transaction_rows": 57,
+                "units_sold": 351,
+                "revenue": "1002.310000"
+            },
+            {
+                "Country": "Saudi Arabia",
+                "transactions": 1,
+                "transaction_rows": 9,
+                "units_sold": 80,
+                "revenue": "145.920000"
+            }
+        ],
+        "basket_distribution": [
+            {
+                "group_id": 1,
+                "basket_size": "1",
+                "transactions": 1500
+            },
+            {
+                "group_id": 2,
+                "basket_size": "2-5",
+                "transactions": 2854
+            },
+            {
+                "group_id": 3,
+                "basket_size": "6-10",
+                "transactions": 3002
+            },
+            {
+                "group_id": 4,
+                "basket_size": "11-20",
+                "transactions": 4994
+            },
+            {
+                "group_id": 5,
+                "basket_size": "21-50",
+                "transactions": 5327
+            },
+            {
+                "group_id": 6,
+                "basket_size": "51+",
+                "transactions": 2096
+            }
+        ],
+        "top_revenue_products": [
+            {
+                "StockCode": "22423",
+                "Description": "REGENCY CAKESTAND 3 TIER",
+                "units_sold": 13851,
+                "revenue": "174156.540000"
+            },
+            {
+                "StockCode": "23843",
+                "Description": "PAPER CRAFT , LITTLE BIRDIE",
+                "units_sold": 80995,
+                "revenue": "168469.600000"
+            },
+            {
+                "StockCode": "85123A",
+                "Description": "WHITE HANGING HEART T-LIGHT HOLDER",
+                "units_sold": 37933,
+                "revenue": "106415.230000"
+            },
+            {
+                "StockCode": "47566",
+                "Description": "PARTY BUNTING",
+                "units_sold": 18283,
+                "revenue": "99445.230000"
+            },
+            {
+                "StockCode": "85099B",
+                "Description": "JUMBO BAG RED RETROSPOT",
+                "units_sold": 48371,
+                "revenue": "94159.810000"
+            },
+            {
+                "StockCode": "23166",
+                "Description": "MEDIUM CERAMIC TOP STORAGE JAR",
+                "units_sold": 78033,
+                "revenue": "81700.920000"
+            },
+            {
+                "StockCode": "23084",
+                "Description": "RABBIT NIGHT LIGHT",
+                "units_sold": 30739,
+                "revenue": "66870.030000"
+            },
+            {
+                "StockCode": "22086",
+                "Description": "PAPER CHAIN KIT 50'S CHRISTMAS",
+                "units_sold": 19329,
+                "revenue": "64875.590000"
+            },
+            {
+                "StockCode": "84879",
+                "Description": "ASSORTED COLOUR BIRD ORNAMENT",
+                "units_sold": 36362,
+                "revenue": "58927.620000"
+            },
+            {
+                "StockCode": "79321",
+                "Description": "CHILLI LIGHTS",
+                "units_sold": 10302,
+                "revenue": "54096.360000"
+            }
+        ]
+    },
+    "source": "hdfs://127.0.0.1:9000/market-basket-analysis/processed/online_retail_cleaned",
+    "currency": "GBP",
+    "status": "PASS"
+}

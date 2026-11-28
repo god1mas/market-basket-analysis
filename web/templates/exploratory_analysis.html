@@ -1,0 +1,72 @@
+﻿{% extends "base.html" %}
+
+{% block content %}
+
+<nav class="section-navigation" aria-label="Analysis sections">
+    {% for section in sections %}
+    <a href="#{{ section.id }}">{{ section.title }}</a>
+    {% endfor %}
+</nav>
+
+<div class="analysis-grid">
+    {% for section in sections %}
+
+    <section class="panel analysis-panel" id="{{ section.id }}">
+
+        <span class="eyebrow">ANALYSIS {{ loop.index }}</span>
+
+        <h2>{{ section.title }}</h2>
+        <p>{{ section.description }}</p>
+
+        <div class="chart-container chart-container-large">
+            <canvas id="chart-{{ section.id }}"
+                    aria-label="{{ section.title }}"
+                    role="img"></canvas>
+        </div>
+
+        <p class="insight">{{ section.insight }}</p>
+
+        <details class="data-details">
+
+            <summary>
+                View Data Table ({{ section.rows | length }} rows)
+            </summary>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            {% for column in section.columns %}
+                            <th scope="col">{{ column[1] }}</th>
+                            {% endfor %}
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for row in section.rows %}
+                        <tr>
+                            {% for column in section.columns %}
+                            <td>{{ display(row[column[0]], column[2]) }}</td>
+                            {% endfor %}
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+
+        </details>
+
+    </section>
+
+    {% endfor %}
+</div>
+
+<script type="application/json" id="chart-data">
+    {{ {"sections": sections} | tojson }}
+</script>
+
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='vendor/chart.umd.js') }}" defer></script>
+<script src="{{ url_for('static', filename='js/analytics.js') }}" defer></script>
+{% endblock %}

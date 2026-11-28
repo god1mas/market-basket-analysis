@@ -1,0 +1,33 @@
+{
+    "total_rows": 522540,
+    "total_columns": 8,
+    "quality_checks": {
+        "cancelled_rows": 0,
+        "invalid_quantity": 0,
+        "invalid_price": 0,
+        "non_product_entries": 0,
+        "invalid_required_fields": 0
+    },
+    "overview": {
+        "unique_invoices": 19773,
+        "unique_products": 3799,
+        "unique_customers": 4334,
+        "unique_countries": 38,
+        "missing_customer_id": 131387,
+        "missing_description": 0,
+        "start_date": "2010-12-01 08:26:00",
+        "end_date": "2011-12-09 12:50:00"
+    },
+    "schema": {
+        "InvoiceNo": "string",
+        "StockCode": "string",
+        "Description": "string",
+        "Quantity": "int",
+        "InvoiceDate": "timestamp",
+        "UnitPrice": "decimal(18,6)",
+        "CustomerID": "string",
+        "Country": "string"
+    },
+    "source": "hdfs://127.0.0.1:9000/market-basket-analysis/processed/online_retail_cleaned",
+    "status": "PASS"
+}
